@@ -12,7 +12,7 @@ Okay, testing this out - something that seemingly would have been impossible 2-3
 
 **Trail Reviews** are honest write-ups of parks and the trails inside them. Parks get a review. Trails get a review and a rating of one to five blazes.
 
-**Trail Thoughts** is personal writing: Reflections, Books, and Everything Else.
+**Trail Thoughts** is personal writing: Reflections, Reading, and Everything Else.
 
 ## Why blazes
 

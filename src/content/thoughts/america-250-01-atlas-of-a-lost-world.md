@@ -1,7 +1,7 @@
 ---
 title: "Atlas of a Lost World"
 date: 2026-11-20
-category: "Books"
+category: "Reading"
 summary: "Sample review showing the layout of a book review. Delete this file before publishing."
 series: america-250
 book: 1

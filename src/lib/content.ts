@@ -47,7 +47,7 @@ export function trailsForThought(thought: Thought, trails: Trail[]): Trail[] {
 
 export const CATEGORIES = [
   { name: 'Reflections', slug: 'reflections', blurb: 'Slow, personal essays.' },
-  { name: 'Books', slug: 'books', blurb: "What I'm reading and what it stirs up." },
+  { name: 'Reading', slug: 'reading', blurb: "What I'm reading and what it stirs up." },
   { name: 'Everything Else', slug: 'everything-else', blurb: "Whatever doesn't fit elsewhere." },
 ] as const;
 

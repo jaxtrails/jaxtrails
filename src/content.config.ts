@@ -39,7 +39,7 @@ const thoughts = defineCollection({
   schema: z.object({
     title: z.string(),
     date: z.coerce.date(),
-    category: z.enum(['Reflections', 'Books', 'Everything Else']),
+    category: z.enum(['Reflections', 'Reading', 'Everything Else']),
     summary: z.string(),
     relatedTrails: z.array(reference('trails')).default([]),
     // Reading series. Set series: america-250 on any post that belongs to it.
