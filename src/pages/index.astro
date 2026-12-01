@@ -1,23 +1,31 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { SHOW_REVIEWS } from '../config';
 import { categorySlug, getParks, getThoughts, getTrails, trailCount, trailsInPark } from '../lib/content';
 
 const [parks, trails, thoughts] = await Promise.all([getParks(), getTrails(), getThoughts()]);
 const latestParks = parks.slice(0, 3);
-const latestThoughts = thoughts.slice(0, 3);
+const latestThoughts = thoughts.slice(0, SHOW_REVIEWS ? 3 : 5);
 ---
 
 <BaseLayout>
   <section class="hero">
-    <div class="eyebrow">Trail reviews and personal writing</div>
+    <div class="eyebrow">{SHOW_REVIEWS ? 'Trail reviews and personal writing' : 'Personal writing'}</div>
     <h1>Notes from the trail, written down.</h1>
-    <p>
-      Honest reviews of parks and the trails inside them on one path, slower writing about what I think about out there
-      on the other. Pick a direction.
-    </p>
+    {
+      SHOW_REVIEWS ? (
+        <p>
+          Honest reviews of parks and the trails inside them on one path, slower writing about what I think about out
+          there on the other. Pick a direction.
+        </p>
+      ) : (
+        <p>Slower writing about what I think about out there: reflections, books, and everything else.</p>
+      )
+    }
   </section>
 
   <div class="fork">
+    {SHOW_REVIEWS && (
     <section>
       <a class="sign" href="/reviews/">Trail Reviews</a>
       <p class="blurb">
@@ -40,6 +48,7 @@ const latestThoughts = thoughts.slice(0, 3);
       </div>
       <a class="more" href="/reviews/">All parks and trails &rarr;</a>
     </section>
+    )}
 
     <section>
       <a class="sign sign--right" href="/thoughts/">Trail Thoughts</a>

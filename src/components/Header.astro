@@ -1,4 +1,5 @@
 ---
+import { SHOW_REVIEWS } from '../config';
 interface Props {
   active?: 'reviews' | 'thoughts' | 'about' | '';
 }
@@ -7,7 +8,7 @@ const links = [
   { key: 'reviews', href: '/reviews/', label: 'Trail Reviews' },
   { key: 'thoughts', href: '/thoughts/', label: 'Trail Thoughts' },
   { key: 'about', href: '/about/', label: 'About' },
-];
+].filter((l) => SHOW_REVIEWS || l.key !== 'reviews');
 ---
 
 <header class="site-header">

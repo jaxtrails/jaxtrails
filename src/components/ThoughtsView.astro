@@ -1,5 +1,6 @@
 ---
 import PostItem from './PostItem.astro';
+import { SHOW_REVIEWS } from '../config';
 import { CATEGORIES, type Thought } from '../lib/content';
 
 interface Props {
@@ -44,10 +45,14 @@ const { posts, current = '', blurb } = Astro.props;
         }
       </div>
     </div>
-    <div class="panel">
-      <h2>Looking for a trail?</h2>
-      <p>Rated reviews of parks and their trails live on the other path.</p>
-      <a class="more" href="/reviews/">Trail Reviews &rarr;</a>
-    </div>
+    {
+      SHOW_REVIEWS && (
+        <div class="panel">
+          <h2>Looking for a trail?</h2>
+          <p>Rated reviews of parks and their trails live on the other path.</p>
+          <a class="more" href="/reviews/">Trail Reviews &rarr;</a>
+        </div>
+      )
+    }
   </aside>
 </div>

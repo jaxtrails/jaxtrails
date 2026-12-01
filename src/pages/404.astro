@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { SHOW_REVIEWS } from '../config';
 ---
 
 <BaseLayout title="Page not found">
@@ -8,7 +9,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     <p>That page doesn't exist, or it moved. Head back to a path that does.</p>
     <p style="margin-top: 16px">
       <a class="more" href="/">Home</a> &nbsp;
-      <a class="more" href="/reviews/">Trail Reviews</a> &nbsp;
+      {SHOW_REVIEWS && <a class="more" href="/reviews/">Trail Reviews</a>} &nbsp;
       <a class="more" href="/thoughts/">Trail Thoughts</a>
     </p>
   </section>
