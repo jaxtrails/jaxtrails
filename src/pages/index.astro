@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import SectionHead from '../components/SectionHead.astro';
 import { SHOW_REVIEWS } from '../config';
 import { categorySlug, fmtDate, getThoughts } from '../lib/content';
 
@@ -31,11 +32,7 @@ const boxes = [
   </div>
 
   <section class="newest">
-    <div class="newest-head">
-      <span class="bar" aria-hidden="true"></span>
-      <h2>Newest</h2>
-      <span class="rule" aria-hidden="true"></span>
-    </div>
+    <SectionHead title="Newest" />
     <div class="rows">
       {
         latest.length === 0 ? (
@@ -92,20 +89,6 @@ const boxes = [
   .box:hover { background: #fff; text-decoration: none; }
 
   .newest { margin-bottom: 72px; }
-  .newest-head { display: flex; align-items: center; gap: 16px; }
-  .newest-head .bar { width: 10px; height: 40px; background: var(--blaze); flex: 0 0 auto; }
-  .newest-head h2 {
-    margin: 0;
-    font-family: var(--label);
-    font-size: 32px;
-    font-weight: 600;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    color: var(--pine);
-    white-space: nowrap;
-  }
-  .newest-head .rule { flex: 1 1 40px; height: 2px; background: var(--pine); }
-
   .rows { margin-top: 12px; }
   .rows .item { padding: 22px 0; border-top: 1px solid var(--line); }
   .rows .item:last-child { border-bottom: 1px solid var(--line); }

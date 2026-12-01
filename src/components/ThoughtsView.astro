@@ -1,32 +1,23 @@
 ---
 import PostItem from './PostItem.astro';
+import PageHead from './PageHead.astro';
 import type { Thought } from '../lib/content';
 
 interface Props {
   posts: Thought[];
-  title: string; // the section name, e.g. "Reflections"
+  title: string; // e.g. "Reflections"
+  backHref?: string;
+  backLabel?: string;
 }
-const { posts, title } = Astro.props;
+const { posts, title, backHref, backLabel } = Astro.props;
 ---
 
-<section class="head">
-  <a class="back" href="/">&larr; Trail Thoughts</a>
-  <h1>{title}</h1>
-</section>
+<PageHead title={title} backHref={backHref} backLabel={backLabel} />
 
 <div class="list">
   {posts.length === 0 ? <p class="empty">Nothing here yet.</p> : posts.map((p) => <PostItem post={p} />)}
 </div>
 
 <style>
-  .head { padding: 64px 0 24px; }
-  .back {
-    display: inline-flex; align-items: center; min-height: 44px;
-    font-family: var(--label); font-size: 14px; font-weight: 500;
-    letter-spacing: 0.18em; text-transform: uppercase;
-    color: var(--ember); text-decoration: none;
-  }
-  .back:hover { text-decoration: underline; }
-  .head h1 { margin: 8px 0 0; font-size: clamp(40px, 7vw, 64px); line-height: 1.04; font-weight: 600; letter-spacing: -0.015em; }
   .list { margin-bottom: 72px; }
 </style>

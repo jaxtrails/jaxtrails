@@ -1,0 +1,29 @@
+---
+// Blue blaze, title, then a rule running across the column.
+interface Props {
+  title: string;
+}
+const { title } = Astro.props;
+---
+
+<div class="section-head">
+  <span class="bar" aria-hidden="true"></span>
+  <h2>{title}</h2>
+  <span class="rule" aria-hidden="true"></span>
+</div>
+
+<style>
+  .section-head { display: flex; align-items: center; gap: 16px; }
+  .bar { width: 10px; height: 40px; background: var(--blaze); flex: 0 0 auto; }
+  h2 {
+    margin: 0;
+    font-family: var(--label);
+    font-size: 32px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--pine);
+    white-space: nowrap;
+  }
+  .rule { flex: 1 1 40px; height: 2px; background: var(--pine); }
+</style>

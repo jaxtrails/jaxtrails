@@ -1,11 +1,13 @@
 ---
 import SampleTag from './SampleTag.astro';
 import { categorySlug, fmtDate, type Thought } from '../lib/content';
+import { SERIES } from '../lib/books';
 
 interface Props {
   post: Thought;
 }
 const { post } = Astro.props;
+const inSeries = post.data.series === SERIES.slug;
 ---
 
 <article class="post">
@@ -21,4 +23,5 @@ const { post } = Astro.props;
   </h2>
   <p>{post.data.summary}</p>
   <a class="more" href={`/thoughts/${post.id}/`}>Read &rarr;</a>
+  {inSeries && <div class="label series-tag">{SERIES.name} series</div>}
 </article>
