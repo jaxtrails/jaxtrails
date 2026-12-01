@@ -13,6 +13,6 @@ const all = await getThoughts();
 const posts = all.filter((t) => categorySlug(t.data.category) === cat.slug);
 ---
 
-<BaseLayout title={cat.name} description={`Trail Thoughts: ${cat.blurb}`} active="thoughts">
-  <ThoughtsView posts={posts} current={cat.slug} blurb={cat.blurb} />
+<BaseLayout title={cat.name} description={`Trail Thoughts: ${cat.blurb}`} active="thoughts" minimalFooter>
+  <ThoughtsView posts={posts} title={cat.name} />
 </BaseLayout>

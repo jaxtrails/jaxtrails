@@ -10,7 +10,7 @@ const [parks, allTrails] = await Promise.all([getParks(), getTrails()]);
 const parkById = new Map(parks.map((p) => [p.id, p]));
 // A trail only shows if its park is visible too.
 const trails = allTrails.filter((t) => parkById.has(t.data.park.id));
-if (!SHOW_REVIEWS) return Astro.redirect('/thoughts/');
+if (!SHOW_REVIEWS) return Astro.redirect('/');
 ---
 
 <BaseLayout title="All trails" description="Every trail reviewed, newest first." active="reviews">

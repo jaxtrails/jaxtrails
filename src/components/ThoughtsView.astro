@@ -1,58 +1,32 @@
 ---
 import PostItem from './PostItem.astro';
-import { SHOW_REVIEWS } from '../config';
-import { CATEGORIES, type Thought } from '../lib/content';
+import type { Thought } from '../lib/content';
 
 interface Props {
   posts: Thought[];
-  current?: string; // category slug, or '' for all
-  blurb: string;
+  title: string; // the section name, e.g. "Reflections"
 }
-const { posts, current = '', blurb } = Astro.props;
+const { posts, title } = Astro.props;
 ---
 
-<section class="page-head">
-  <h1 class="sign sign--right sign--page">Trail Thoughts</h1>
-  <p>{blurb}</p>
+<section class="head">
+  <a class="back" href="/">&larr; Trail Thoughts</a>
+  <h1>{title}</h1>
 </section>
 
-<div class="chips" role="group" aria-label="Filter by subcategory">
-  <a class="chip" href="/thoughts/" aria-current={current === '' ? 'true' : undefined}>All</a>
-  {
-    CATEGORIES.map((c) => (
-      <a class="chip" href={`/thoughts/category/${c.slug}/`} aria-current={current === c.slug ? 'true' : undefined}>
-        {c.name}
-      </a>
-    ))
-  }
+<div class="list">
+  {posts.length === 0 ? <p class="empty">Nothing here yet.</p> : posts.map((p) => <PostItem post={p} />)}
 </div>
 
-<div class="cols">
-  <div class="main">
-    {posts.length === 0 ? <p class="empty">Nothing here yet.</p> : posts.map((p) => <PostItem post={p} />)}
-  </div>
-  <aside class="side">
-    <div class="panel">
-      <div class="panel-title">Subcategories</div>
-      <div class="links">
-        {
-          CATEGORIES.map((c) => (
-            <a href={`/thoughts/category/${c.slug}/`}>
-              {c.name}
-              <small>{c.blurb}</small>
-            </a>
-          ))
-        }
-      </div>
-    </div>
-    {
-      SHOW_REVIEWS && (
-        <div class="panel">
-          <h2>Looking for a trail?</h2>
-          <p>Rated reviews of parks and their trails live on the other path.</p>
-          <a class="more" href="/reviews/">Trail Reviews &rarr;</a>
-        </div>
-      )
-    }
-  </aside>
-</div>
+<style>
+  .head { padding: 64px 0 24px; }
+  .back {
+    display: inline-flex; align-items: center; min-height: 44px;
+    font-family: var(--label); font-size: 14px; font-weight: 500;
+    letter-spacing: 0.18em; text-transform: uppercase;
+    color: var(--ember); text-decoration: none;
+  }
+  .back:hover { text-decoration: underline; }
+  .head h1 { margin: 8px 0 0; font-size: clamp(40px, 7vw, 64px); line-height: 1.04; font-weight: 600; letter-spacing: -0.015em; }
+  .list { margin-bottom: 72px; }
+</style>

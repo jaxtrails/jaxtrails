@@ -12,7 +12,7 @@ const st = await getSeriesState();
 <BaseLayout title="Reading" description="Book reviews and reading series." active="thoughts">
   <section class="page-head"><h1 class="sign sign--right sign--page">Reading</h1></section>
   <div class="chips" role="group" aria-label="Filter by subcategory">
-    <a class="chip" href="/thoughts/">All</a>
+    <a class="chip" href="/">All</a>
     {CATEGORIES.map((c) => <a class="chip" href={`/thoughts/category/${c.slug}/`} aria-current={c.slug === 'reading' ? 'true' : undefined}>{c.name}</a>)}
   </div>
   <div class="cols">
@@ -39,7 +39,7 @@ const st = await getSeriesState();
       </div>
       <div class="panel">
         <div class="panel-title">All writing</div>
-        <div class="links"><a href="/thoughts/">Trail Thoughts<small>Every post in one list.</small></a></div>
+        <div class="links"><a href="/">Trail Thoughts<small>The newest posts.</small></a></div>
       </div>
     </aside>
   </div>

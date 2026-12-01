@@ -7,7 +7,7 @@ import ParkCard from '../../components/ParkCard.astro';
 import { getParks, getTrails, trailsInPark } from '../../lib/content';
 
 const [parks, trails] = await Promise.all([getParks(), getTrails()]);
-if (!SHOW_REVIEWS) return Astro.redirect('/thoughts/');
+if (!SHOW_REVIEWS) return Astro.redirect('/');
 ---
 
 <BaseLayout

@@ -7,7 +7,7 @@ const rows = BOOKS.map((b) => ({ ...b, status: st.status(b.n), url: st.reviewByB
 ---
 <BaseLayout title="The shelf · America 250" description="All 250 books in the America 250 series." active="thoughts">
   <nav class="crumbs" aria-label="Breadcrumb">
-    <a href="/thoughts/">Trail Thoughts</a><span aria-hidden="true">&rsaquo;</span>
+    <a href="/">Trail Thoughts</a><span aria-hidden="true">&rsaquo;</span>
     <a href="/thoughts/category/reading/">Reading</a><span aria-hidden="true">&rsaquo;</span>
     <a href={seriesUrl()}>America 250</a>
   </nav>

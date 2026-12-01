@@ -1,5 +1,9 @@
 ---
 import { SHOW_REVIEWS } from '../config';
+interface Props {
+  links?: boolean;
+}
+const { links = true } = Astro.props;
 const year = new Date().getFullYear();
 ---
 
@@ -17,10 +21,14 @@ const year = new Date().getFullYear();
   <div class="footer-bar">
     <div>
       <span>&copy; {year} JaxTrails</span>
-      <span>
-        {SHOW_REVIEWS && <><a href="/reviews/">Trail Reviews</a> &middot; </>}<a href="/thoughts/">Trail Thoughts</a> &middot;
-        <a href="/about/">About</a>
-      </span>
+      {
+        links && (
+          <span>
+            {SHOW_REVIEWS && <><a href="/reviews/">Trail Reviews</a> &middot; </>}<a href="/">Trail Thoughts</a> &middot;
+            <a href="/about/">About</a>
+          </span>
+        )
+      }
     </div>
   </div>
 </footer>

@@ -6,7 +6,7 @@ interface Props {
 const { active = '' } = Astro.props;
 const links = [
   { key: 'reviews', href: '/reviews/', label: 'Trail Reviews' },
-  { key: 'thoughts', href: '/thoughts/', label: 'Trail Thoughts' },
+  { key: 'thoughts', href: '/', label: 'Trail Thoughts' },
   { key: 'about', href: '/about/', label: 'About' },
 ].filter((l) => SHOW_REVIEWS || l.key !== 'reviews');
 ---

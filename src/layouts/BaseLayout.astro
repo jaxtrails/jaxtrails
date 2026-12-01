@@ -8,6 +8,7 @@ interface Props {
   title?: string;
   description?: string;
   active?: 'reviews' | 'thoughts' | 'about' | '';
+  minimalFooter?: boolean; // copyright line only, no footer links
 }
 const {
   title,
@@ -15,6 +16,7 @@ const {
     ? 'Trail reviews and personal writing from the trail.'
     : 'Personal writing from the trail.',
   active = '',
+  minimalFooter = false,
 } = Astro.props;
 const fullTitle = title ? `${title} · JaxTrails` : 'JaxTrails';
 ---
@@ -42,6 +44,6 @@ const fullTitle = title ? `${title} · JaxTrails` : 'JaxTrails';
     <main id="main" class="wrap">
       <slot />
     </main>
-    <Footer />
+    <Footer links={!minimalFooter} />
   </body>
 </html>
