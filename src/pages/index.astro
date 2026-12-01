@@ -1,93 +1,117 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { SHOW_REVIEWS } from '../config';
-import { categorySlug, getParks, getThoughts, getTrails, trailCount, trailsInPark } from '../lib/content';
+import { categorySlug, fmtDate, getThoughts } from '../lib/content';
 
-const [parks, trails, thoughts] = await Promise.all([getParks(), getTrails(), getThoughts()]);
-const latestParks = parks.slice(0, 3);
-const latestThoughts = thoughts.slice(0, SHOW_REVIEWS ? 3 : 5);
+const thoughts = await getThoughts();
+const latest = thoughts.slice(0, 5);
+
+// Boxes under the hero. Trail Reviews only appears while SHOW_REVIEWS is on.
+const boxes = [
+  ...(SHOW_REVIEWS ? [{ title: 'Trail Reviews', href: '/reviews/' }] : []),
+  { title: 'Reflections', href: '/thoughts/category/reflections/' },
+  { title: 'Reading', href: '/thoughts/category/reading/' },
+];
 ---
 
 <BaseLayout>
   <section class="hero">
-    <div class="eyebrow">{SHOW_REVIEWS ? 'Trail reviews and personal writing' : 'Personal writing'}</div>
-    <h1>Notes from the trail, written down.</h1>
-    {
-      SHOW_REVIEWS ? (
-        <p>
-          Honest reviews of parks and the trails inside them on one path, slower writing about what I think about out
-          there on the other. Pick a direction.
-        </p>
-      ) : (
-        <p>Slower writing about what I think about out there: reflections, books, and everything else.</p>
-      )
-    }
+    <div class="eyebrow">Personal writing</div>
+    <h1>Trail Thoughts</h1>
   </section>
 
-  <div class="fork">
-    {SHOW_REVIEWS && (
-    <section>
-      <a class="sign" href="/reviews/">Trail Reviews</a>
-      <p class="blurb">
-        Parks and the trails inside them, rated and written up: what it's like, who it's for, and what to know before
-        you go.
-      </p>
-      <div class="rows">
-        {
-          latestParks.length === 0 ? (
-            <p class="empty">No reviews yet.</p>
-          ) : (
-            latestParks.map((p) => (
-              <div class="item">
-                <a href={`/reviews/${p.id}/`}>{p.data.title}</a>
-                <div class="label">Park &middot; {trailCount(trailsInPark(trails, p.id).length)}</div>
-              </div>
-            ))
-          )
-        }
-      </div>
-      <a class="more" href="/reviews/">All parks and trails &rarr;</a>
-    </section>
-    )}
-
-    <section>
-      <a class="sign sign--right" href="/thoughts/">Trail Thoughts</a>
-      <p class="blurb">Personal writing in three streams: Reflections, Reading, and Everything Else.</p>
-      <div class="rows">
-        {
-          latestThoughts.length === 0 ? (
-            <p class="empty">No posts yet.</p>
-          ) : (
-            latestThoughts.map((t) => (
-              <div class="item">
-                <a href={`/thoughts/${t.id}/`}>{t.data.title}</a>
-                <div class="label">
-                  {t.data.date.toLocaleDateString('en-US', {
-                    month: 'short',
-                    day: 'numeric',
-                    year: 'numeric',
-                    timeZone: 'UTC',
-                  })}{' '}
-                  &middot;{' '}
-                  <a class="accent" href={`/thoughts/category/${categorySlug(t.data.category)}/`} style="text-decoration: none">
-                    {t.data.category}
-                  </a>
-                </div>
-              </div>
-            ))
-          )
-        }
-      </div>
-      <a class="more" href="/thoughts/">All trail thoughts &rarr;</a>
-    </section>
+  <div class="boxes">
+    {
+      boxes.map((b) => (
+        <a class="box" href={b.href}>
+          {b.title}
+        </a>
+      ))
+    }
   </div>
 
-  <section class="about-strip">
-    <div class="head">
+  <section class="newest">
+    <div class="newest-head">
       <span class="bar" aria-hidden="true"></span>
-      <div class="label">About this place</div>
+      <h2>Newest</h2>
+      <span class="rule" aria-hidden="true"></span>
     </div>
-    <p>[Two or three sentences about you and why you're writing.]</p>
-    <a class="more" href="/about/">More about me &rarr;</a>
+    <div class="rows">
+      {
+        latest.length === 0 ? (
+          <p class="empty">No posts yet.</p>
+        ) : (
+          latest.map((t) => (
+            <div class="item">
+              <div class="label">
+                {fmtDate(t.data.date)} &middot;{' '}
+                <a class="accent" href={`/thoughts/category/${categorySlug(t.data.category)}/`} style="text-decoration: none">
+                  {t.data.category}
+                </a>
+              </div>
+              <a class="title" href={`/thoughts/${t.id}/`}>
+                {t.data.title}
+              </a>
+              {t.data.book !== undefined ? (
+                <div class="label series">America 250 &middot; Book {t.data.book}</div>
+              ) : (
+                <p>{t.data.summary}</p>
+              )}
+            </div>
+          ))
+        )
+      }
+    </div>
+    <a class="more" href="/thoughts/">All trail thoughts &rarr;</a>
   </section>
 </BaseLayout>
+
+<style>
+  .hero { padding-bottom: 40px; }
+  .hero h1 { margin-bottom: 0; }
+
+  .boxes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 24px;
+    margin-bottom: 56px;
+  }
+  .box {
+    display: block;
+    padding: 28px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-left: 10px solid var(--blaze);
+    color: var(--pine);
+    text-decoration: none;
+    font-family: var(--label);
+    font-size: 26px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+  .box:hover { background: #fff; text-decoration: none; }
+
+  .newest { margin-bottom: 72px; }
+  .newest-head { display: flex; align-items: center; gap: 16px; }
+  .newest-head .bar { width: 10px; height: 40px; background: var(--blaze); flex: 0 0 auto; }
+  .newest-head h2 {
+    margin: 0;
+    font-family: var(--label);
+    font-size: 32px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--pine);
+    white-space: nowrap;
+  }
+  .newest-head .rule { flex: 1 1 40px; height: 2px; background: var(--pine); }
+
+  .rows { margin-top: 12px; }
+  .rows .item { padding: 22px 0; border-top: 1px solid var(--line); }
+  .rows .item:last-child { border-bottom: 1px solid var(--line); }
+  .rows .title { display: block; margin-top: 4px; font-size: 28px; font-weight: 600; line-height: 1.2; color: var(--ink); text-decoration: none; }
+  .rows .title:hover { text-decoration: underline; }
+  .rows .item p { margin: 6px 0 0; color: var(--body); max-width: 34em; }
+  .rows .series { margin-top: 6px; font-size: 12px; }
+</style>
