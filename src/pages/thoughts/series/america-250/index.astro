@@ -4,13 +4,11 @@ import SectionHead from '../../../../components/SectionHead.astro';
 import PostItem from '../../../../components/PostItem.astro';
 import EraBar from '../../../../components/EraBar.astro';
 import BookCover from '../../../../components/BookCover.astro';
-import { BOOKS, ERAS, SERIES, bookByNumber, eraOf, getSeriesState, shelfUrl, splitTitle } from '../../../../lib/books';
+import { ERAS, SERIES, bookByNumber, eraOf, getSeriesState, shelfUrl, splitTitle } from '../../../../lib/books';
 
 const st = await getSeriesState();
 const cur = bookByNumber(SERIES.currentlyReading)!;
 const curEra = eraOf(cur);
-const up = BOOKS.filter((b) => st.status(b.n) === 'next').slice(0, 6);
-const eraName = (n: number) => ERAS[n - 1].name;
 ---
 <BaseLayout title="America 250" description="250 books on American history, read in chronological order." active="thoughts" minimalFooter>
   <section class="top">
@@ -44,17 +42,6 @@ const eraName = (n: number) => ERAS[n - 1].name;
     <span class="series-count">{st.readCount} read &middot; 1 reading &middot; {SERIES.total - st.readCount - 1} up next</span>
     <span class="series-open">Open the shelf &rarr;</span>
   </a>
-
-  <div class="gap"><SectionHead title="Up next" /></div>
-  <div class="upnext">
-    {up.map((b) => (
-      <a class="up" href={shelfUrl()}>
-        <span class="up-n">{b.n}</span>
-        <span class="up-t">{splitTitle(b.title).main}</span>
-        <span class="label">{b.author}</span>
-      </a>
-    ))}
-  </div>
 
   <div class="gap"><SectionHead title="Reviews" /></div>
   <div class="filter">
@@ -100,11 +87,6 @@ const eraName = (n: number) => ERAS[n - 1].name;
   .cur { margin-top: 28px; gap: 24px 32px; }
   .subtitle { font-size: 20px; color: var(--body); margin: 2px 0 8px; }
   .shelf-box { margin-top: 40px; }
-  .upnext { margin-top: 20px; border-bottom: 1px solid var(--line); }
-  .up { display: flex; align-items: baseline; gap: 16px; padding: 14px 0; border-top: 1px solid var(--line); text-decoration: none; color: var(--ink); }
-  .up:hover .up-t { text-decoration: underline; }
-  .up-n { font-family: var(--label); font-size: 20px; font-weight: 600; color: var(--usa-navy); min-width: 36px; }
-  .up-t { font-size: 22px; font-weight: 600; }
   .filter { margin-top: 20px; display: flex; align-items: center; gap: 12px; }
   .filter .era-select { margin: 0; }
   #review-list { margin-top: 12px; }
