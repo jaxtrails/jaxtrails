@@ -39,7 +39,7 @@ const link = (n: number) => { const r = st?.reviewByBook.get(n); return r ? `/th
 
 <BaseLayout title={post.data.title} description={post.data.summary} active="thoughts">
   <nav class="crumbs" aria-label="Breadcrumb">
-    <a href="/thoughts/">Trail Thoughts</a>
+    <a href="/">Trail Thoughts</a>
     <span aria-hidden="true">&rsaquo;</span>
     <a href={`/thoughts/category/${catSlug}/`}>{post.data.category}</a>
     {inSeries && (<><span aria-hidden="true">&rsaquo;</span><a href={seriesUrl()}>America 250</a></>)}

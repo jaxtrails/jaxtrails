@@ -1,0 +1,11 @@
+---
+import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import ThoughtsView from '../../../../components/ThoughtsView.astro';
+import { getThoughts } from '../../../../lib/content';
+
+const all = await getThoughts();
+const posts = all.filter((t) => t.data.category === 'Reading');
+---
+<BaseLayout title="All Reading" description="Every post in Reading." active="thoughts" minimalFooter>
+  <ThoughtsView posts={posts} title="All Reading" backHref="/thoughts/category/reading/" backLabel="Reading" />
+</BaseLayout>

@@ -354,3 +354,6 @@ a.sign:hover { text-decoration: none; background: #26382e; }
 .prevnext > * { flex: 1 1 220px; padding: 16px 18px; border: 1px solid var(--line); background: var(--card); text-decoration: none; color: var(--ink); font-weight: 600; }
 .prevnext .label { display: block; margin-bottom: 4px; }
 .prevnext > span { color: var(--muted); }
+
+/* Small grey note under a post's Read link when it belongs to a series */
+.post .series-tag { margin-top: 2px; font-size: 12px; }

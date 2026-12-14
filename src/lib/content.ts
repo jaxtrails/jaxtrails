@@ -1,4 +1,5 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
+import { SHOW_REVIEWS } from '../config';
 
 export type Park = CollectionEntry<'parks'>;
 export type Trail = CollectionEntry<'trails'>;
@@ -9,11 +10,13 @@ const visible = <T extends { data: { draft: boolean } }>(e: T) =>
   import.meta.env.PROD ? !e.data.draft : true;
 
 export async function getParks(): Promise<Park[]> {
+  if (!SHOW_REVIEWS) return [];
   const all = (await getCollection('parks')).filter(visible);
   return all.sort((a, b) => b.data.visited.getTime() - a.data.visited.getTime());
 }
 
 export async function getTrails(): Promise<Trail[]> {
+  if (!SHOW_REVIEWS) return [];
   const all = (await getCollection('trails')).filter(visible);
   return all.sort((a, b) => b.data.visited.getTime() - a.data.visited.getTime());
 }
@@ -44,7 +47,7 @@ export function trailsForThought(thought: Thought, trails: Trail[]): Trail[] {
 
 export const CATEGORIES = [
   { name: 'Reflections', slug: 'reflections', blurb: 'Slow, personal essays.' },
-  { name: 'Books', slug: 'books', blurb: "What I'm reading and what it stirs up." },
+  { name: 'Reading', slug: 'reading', blurb: "What I'm reading and what it stirs up." },
   { name: 'Everything Else', slug: 'everything-else', blurb: "Whatever doesn't fit elsewhere." },
 ] as const;
 

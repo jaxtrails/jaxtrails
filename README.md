@@ -10,7 +10,7 @@ Everything you publish is a Markdown file. Add or edit a file here on GitHub and
 src/content/
   parks/      one file per park        (the write-up; parks are not rated)
   trails/     one file per trail       (belongs to a park; carries the rating)
-  thoughts/   one file per post        (Reflections, Books, or Everything Else)
+  thoughts/   one file per post        (Reflections, Reading, or Everything Else)
 src/pages/    the page templates (rarely touched)
 src/styles/   colors and fonts live at the top of global.css
 ```
@@ -58,7 +58,7 @@ Create `src/content/thoughts/your-post-title.md`:
 ---
 title: "Your Post Title"
 date: 2026-11-15
-category: "Reflections"   # Reflections, Books, or Everything Else
+category: "Reflections"   # Reflections, Reading, or Everything Else
 summary: "One or two sentences."
 ---
 
