@@ -6,8 +6,6 @@ summary: "A quiet loop with more shade than I expected and a lot of root to watc
 distance: "3.2 mi loop"
 difficulty: Moderate
 rating: 4
-relatedThoughts:
-  - what-the-quiet-is-actually-for
 sample: true
 ---
 
