@@ -6,7 +6,7 @@ eyebrow: About this place
 active: about
 ---
 
-I started this personal writing space as a challenge stemming from a 2025 year end goal setting session, where I vaguely vowed to "get a new hobby", which was doomed to fail given the lack of specificity and the motivating driver being "New Year, New Me".
+I started this personal writing space as a challenge stemming from a 2025 year-end goal-setting session, where I vaguely vowed to “get a new hobby.” Painfully obvious in retrospect, this was doomed to fail given the lack of specificity and the motivating driver being “New Year, New Me.”
 
 After waffling around a few other ventures, the idea of practicing, failing, iterating, and ultimately becoming a better writer continued to nag at me through the balance of 2026, and now here I stand.
 
