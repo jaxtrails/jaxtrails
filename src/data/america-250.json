@@ -13,24 +13,14 @@
   "n": 2,
   "era": 1,
   "type": "Nonfiction",
-  "title": "A Voyage Long and Strange: Rediscovering the New World",
-  "author": "Tony Horwitz",
-  "year": 2008,
-  "period": "c. 1000–1620",
-  "pages": 450
+  "title": "Native Nations: A Millennium in North America",
+  "author": "Kathleen DuVal",
+  "year": 2024,
+  "period": "c. 1000–2000",
+  "pages": 752
  },
  {
   "n": 3,
-  "era": 1,
-  "type": "Nonfiction",
-  "title": "The Earth Shall Weep: A History of Native America",
-  "author": "James Wilson",
-  "year": 1998,
-  "period": "1492–1990s",
-  "pages": 500
- },
- {
-  "n": 4,
   "era": 1,
   "type": "Nonfiction",
   "title": "1491: New Revelations of the Americas Before Columbus",
@@ -38,6 +28,16 @@
   "year": 2005,
   "period": "Pre-1492",
   "pages": 500
+ },
+ {
+  "n": 4,
+  "era": 1,
+  "type": "Nonfiction",
+  "title": "A Voyage Long and Strange: Rediscovering the New World",
+  "author": "Tony Horwitz",
+  "year": 2008,
+  "period": "c. 1000–1620",
+  "pages": 450
  },
  {
   "n": 5,
@@ -73,11 +73,11 @@
   "n": 8,
   "era": 1,
   "type": "Nonfiction",
-  "title": "The Secret Token: Myth, Obsession, and the Search for the Lost Colony of Roanoke",
-  "author": "Andrew Lawler",
-  "year": 2018,
-  "period": "1584–1590",
-  "pages": 400
+  "title": "The Earth Shall Weep: A History of Native America",
+  "author": "James Wilson",
+  "year": 1998,
+  "period": "1492–1990s",
+  "pages": 500
  },
  {
   "n": 9,
@@ -93,21 +93,21 @@
   "n": 10,
   "era": 2,
   "type": "Nonfiction",
+  "title": "The Barbarous Years: The Peopling of British North America",
+  "author": "Bernard Bailyn",
+  "year": 2012,
+  "period": "1600–1675",
+  "pages": 640
+ },
+ {
+  "n": 11,
+  "era": 2,
+  "type": "Nonfiction",
   "title": "A Land As God Made It: Jamestown and the Birth of America",
   "author": "James Horn",
   "year": 2005,
   "period": "1606–1624",
   "pages": 350
- },
- {
-  "n": 11,
-  "era": 2,
-  "type": "Biography",
-  "title": "Pocahontas and the Powhatan Dilemma",
-  "author": "Camilla Townsend",
-  "year": 2004,
-  "period": "1596–1617",
-  "pages": 250
  },
  {
   "n": 12,
@@ -142,45 +142,15 @@
  {
   "n": 15,
   "era": 2,
-  "type": "Nonfiction",
-  "title": "Albion's Seed: Four British Folkways in America",
-  "author": "David Hackett Fischer",
-  "year": 1989,
-  "period": "1629–1775",
-  "pages": 950
+  "type": "Biography",
+  "title": "American Jezebel: The Uncommon Life of Anne Hutchinson, the Woman Who Defied the Puritans",
+  "author": "Eve LaPlante",
+  "year": 2004,
+  "period": "1591–1643",
+  "pages": 350
  },
  {
   "n": 16,
-  "era": 2,
-  "type": "Biography",
-  "title": "Young Washington: How Wilderness and War Forged America's Founding Father",
-  "author": "Peter Stark",
-  "year": 2018,
-  "period": "1732–1758",
-  "pages": 530
- },
- {
-  "n": 17,
-  "era": 2,
-  "type": "Biography",
-  "title": "Daniel Boone: The Life and Legend of an American Pioneer",
-  "author": "John Mack Faragher",
-  "year": 1992,
-  "period": "1734–1820",
-  "pages": 430
- },
- {
-  "n": 18,
-  "era": 2,
-  "type": "Nonfiction",
-  "title": "The Unredeemed Captive: A Family Story from Early America",
-  "author": "John Demos",
-  "year": 1994,
-  "period": "1704–1706",
-  "pages": 300
- },
- {
-  "n": 19,
   "era": 2,
   "type": "Nonfiction",
   "title": "The Name of War: King Philip's War and the Origins of American Identity",
@@ -190,27 +160,27 @@
   "pages": 350
  },
  {
-  "n": 20,
+  "n": 17,
   "era": 2,
   "type": "Nonfiction",
-  "title": "The Witches: Salem, 1692",
-  "author": "Stacy Schiff",
-  "year": 2015,
+  "title": "A Storm of Witchcraft: The Salem Trials and the American Experience",
+  "author": "Emerson W. Baker",
+  "year": 2014,
   "period": "1692–1693",
-  "pages": 500
+  "pages": 416
  },
  {
-  "n": 21,
+  "n": 18,
   "era": 2,
   "type": "Nonfiction",
-  "title": "The Barbarous Years: The Peopling of British North America",
-  "author": "Bernard Bailyn",
-  "year": 2012,
-  "period": "1600–1675",
-  "pages": 640
+  "title": "Albion's Seed: Four British Folkways in America",
+  "author": "David Hackett Fischer",
+  "year": 1989,
+  "period": "1629–1775",
+  "pages": 950
  },
  {
-  "n": 22,
+  "n": 19,
   "era": 2,
   "type": "Nonfiction",
   "title": "The Slave Ship: A Human History",
@@ -220,7 +190,47 @@
   "pages": 450
  },
  {
+  "n": 20,
+  "era": 2,
+  "type": "Nonfiction",
+  "title": "The First Frontier: The Forgotten History of Struggle, Savagery, and Endurance in Early America",
+  "author": "Scott Weidensaul",
+  "year": 2012,
+  "period": "1607–1763",
+  "pages": 500
+ },
+ {
+  "n": 21,
+  "era": 2,
+  "type": "Nonfiction",
+  "title": "The Unredeemed Captive: A Family Story from Early America",
+  "author": "John Demos",
+  "year": 1994,
+  "period": "1704–1706",
+  "pages": 300
+ },
+ {
+  "n": 22,
+  "era": 2,
+  "type": "Biography",
+  "title": "Young Washington: How Wilderness and War Forged America's Founding Father",
+  "author": "Peter Stark",
+  "year": 2018,
+  "period": "1732–1758",
+  "pages": 530
+ },
+ {
   "n": 23,
+  "era": 2,
+  "type": "Biography",
+  "title": "Daniel Boone: The Life and Legend of an American Pioneer",
+  "author": "John Mack Faragher",
+  "year": 1992,
+  "period": "1734–1820",
+  "pages": 430
+ },
+ {
+  "n": 24,
   "era": 2,
   "type": "Nonfiction",
   "title": "The War That Made America: A Short History of the French and Indian War",
@@ -228,16 +238,6 @@
   "year": 2005,
   "period": "1754–1763",
   "pages": 300
- },
- {
-  "n": 24,
-  "era": 2,
-  "type": "Biography",
-  "title": "American Jezebel: The Uncommon Life of Anne Hutchinson, the Woman Who Defied the Puritans",
-  "author": "Eve LaPlante",
-  "year": 2004,
-  "period": "1591–1643",
-  "pages": 350
  },
  {
   "n": 25,
@@ -253,24 +253,14 @@
   "n": 26,
   "era": 3,
   "type": "Nonfiction",
-  "title": "The American Revolution: A History",
-  "author": "Gordon S. Wood",
-  "year": 2002,
-  "period": "1763–1789",
-  "pages": 200
+  "title": "Patriots: The Men Who Started the American Revolution",
+  "author": "A. J. Langguth",
+  "year": 1988,
+  "period": "1761–1783",
+  "pages": 650
  },
  {
   "n": 27,
-  "era": 3,
-  "type": "Nonfiction",
-  "title": "The Indian World of George Washington",
-  "author": "Colin G. Calloway",
-  "year": 2018,
-  "period": "1732–1799",
-  "pages": 550
- },
- {
-  "n": 28,
   "era": 3,
   "type": "Biography",
   "title": "Benjamin Franklin: An American Life",
@@ -280,17 +270,7 @@
   "pages": 600
  },
  {
-  "n": 29,
-  "era": 3,
-  "type": "Biography",
-  "title": "The Revolutionary Samuel Adams",
-  "author": "Stacy Schiff",
-  "year": 2022,
-  "period": "1722–1803",
-  "pages": 450
- },
- {
-  "n": 30,
+  "n": 28,
   "era": 3,
   "type": "Biography",
   "title": "Thomas Paine: Enlightenment, Revolution, and the Birth of Modern Nations",
@@ -300,17 +280,7 @@
   "pages": 400
  },
  {
-  "n": 31,
-  "era": 3,
-  "type": "Nonfiction",
-  "title": "Defiance of the Patriots: The Boston Tea Party and the Making of America",
-  "author": "Benjamin L. Carp",
-  "year": 2010,
-  "period": "1765–1776",
-  "pages": 300
- },
- {
-  "n": 32,
+  "n": 29,
   "era": 3,
   "type": "Nonfiction",
   "title": "Paul Revere's Ride",
@@ -320,7 +290,7 @@
   "pages": 450
  },
  {
-  "n": 33,
+  "n": 30,
   "era": 3,
   "type": "Nonfiction",
   "title": "Bunker Hill: A City, a Siege, a Revolution",
@@ -330,27 +300,17 @@
   "pages": 350
  },
  {
-  "n": 34,
+  "n": 31,
   "era": 3,
   "type": "Nonfiction",
-  "title": "Pox Americana: The Great Smallpox Epidemic of 1775–82",
-  "author": "Elizabeth A. Fenn",
-  "year": 2001,
-  "period": "1775–1782",
-  "pages": 350
+  "title": "The British Are Coming: The War for America, Lexington to Princeton, 1775–1777",
+  "author": "Rick Atkinson",
+  "year": 2019,
+  "period": "1775–1777",
+  "pages": 800
  },
  {
-  "n": 35,
-  "era": 3,
-  "type": "Nonfiction",
-  "title": "Washington's Spies: The Story of America's First Spy Ring",
-  "author": "Alexander Rose",
-  "year": 2006,
-  "period": "1776–1783",
-  "pages": 350
- },
- {
-  "n": 36,
+  "n": 32,
   "era": 3,
   "type": "Nonfiction",
   "title": "1776",
@@ -360,27 +320,7 @@
   "pages": 400
  },
  {
-  "n": 37,
-  "era": 3,
-  "type": "Nonfiction",
-  "title": "Washington's Crossing",
-  "author": "David Hackett Fischer",
-  "year": 2004,
-  "period": "1776–1777",
-  "pages": 550
- },
- {
-  "n": 38,
-  "era": 3,
-  "type": "Biography",
-  "title": "His Excellency: George Washington",
-  "author": "Joseph J. Ellis",
-  "year": 2004,
-  "period": "1732–1799",
-  "pages": 300
- },
- {
-  "n": 39,
+  "n": 33,
   "era": 3,
   "type": "Nonfiction",
   "title": "American Scripture: Making the Declaration of Independence",
@@ -390,27 +330,37 @@
   "pages": 350
  },
  {
-  "n": 40,
+  "n": 34,
   "era": 3,
   "type": "Nonfiction",
-  "title": "Revolutionary Summer: The Birth of American Independence",
-  "author": "Joseph J. Ellis",
-  "year": 2013,
-  "period": "1776",
-  "pages": 250
+  "title": "Washington's Crossing",
+  "author": "David Hackett Fischer",
+  "year": 2004,
+  "period": "1776–1777",
+  "pages": 550
  },
  {
-  "n": 41,
+  "n": 35,
+  "era": 3,
+  "type": "Biography",
+  "title": "Washington: A Life",
+  "author": "Ron Chernow",
+  "year": 2010,
+  "period": "1732–1799",
+  "pages": 900
+ },
+ {
+  "n": 36,
   "era": 3,
   "type": "Nonfiction",
-  "title": "Valiant Ambition: George Washington, Benedict Arnold, and the Fate of the American Revolution",
-  "author": "Nathaniel Philbrick",
-  "year": 2016,
-  "period": "1776–1781",
-  "pages": 450
+  "title": "Washington's Spies: The Story of America's First Spy Ring",
+  "author": "Alexander Rose",
+  "year": 2006,
+  "period": "1776–1783",
+  "pages": 350
  },
  {
-  "n": 42,
+  "n": 37,
   "era": 3,
   "type": "Nonfiction",
   "title": "Saratoga: Turning Point of America's Revolutionary War",
@@ -420,47 +370,27 @@
   "pages": 550
  },
  {
-  "n": 43,
+  "n": 38,
   "era": 3,
   "type": "Nonfiction",
-  "title": "Almost a Miracle: The American Victory in the War of Independence",
-  "author": "John Ferling",
-  "year": 2007,
-  "period": "1775–1783",
-  "pages": 650
+  "title": "The Fate of the Day: The War for America, Fort Ticonderoga to Charleston, 1777–1780",
+  "author": "Rick Atkinson",
+  "year": 2025,
+  "period": "1777–1780",
+  "pages": 900
  },
  {
-  "n": 44,
+  "n": 39,
   "era": 3,
   "type": "Nonfiction",
-  "title": "The Men Who Lost America: British Leadership, the American Revolution, and the Fate of the Empire",
-  "author": "Andrew O'Shaughnessy",
-  "year": 2013,
-  "period": "1763–1783",
-  "pages": 400
- },
- {
-  "n": 45,
-  "era": 3,
-  "type": "Biography",
-  "title": "Abigail Adams",
-  "author": "Woody Holton",
-  "year": 2009,
-  "period": "1744–1818",
+  "title": "Valiant Ambition: George Washington, Benedict Arnold, and the Fate of the American Revolution",
+  "author": "Nathaniel Philbrick",
+  "year": 2016,
+  "period": "1776–1781",
   "pages": 450
  },
  {
-  "n": 46,
-  "era": 3,
-  "type": "Biography",
-  "title": "John Adams",
-  "author": "David McCullough",
-  "year": 2001,
-  "period": "1735–1826",
-  "pages": 750
- },
- {
-  "n": 47,
+  "n": 40,
   "era": 3,
   "type": "Nonfiction",
   "title": "A Great Improvisation: Franklin, France, and the Birth of America",
@@ -470,17 +400,47 @@
   "pages": 450
  },
  {
-  "n": 48,
+  "n": 41,
   "era": 3,
-  "type": "Nonfiction",
-  "title": "Founding Mothers: The Women Who Raised Our Nation",
-  "author": "Cokie Roberts",
-  "year": 2004,
-  "period": "1760s–1800",
+  "type": "Biography",
+  "title": "Washington's General: Nathanael Greene and the Triumph of the American Revolution",
+  "author": "Terry Golway",
+  "year": 2005,
+  "period": "1742–1786",
   "pages": 350
  },
  {
-  "n": 49,
+  "n": 42,
+  "era": 3,
+  "type": "Nonfiction",
+  "title": "Almost a Miracle: The American Victory in the War of Independence",
+  "author": "John Ferling",
+  "year": 2007,
+  "period": "1775–1783",
+  "pages": 650
+ },
+ {
+  "n": 43,
+  "era": 3,
+  "type": "Nonfiction",
+  "title": "The Men Who Lost America: British Leadership, the American Revolution, and the Fate of the Empire",
+  "author": "Andrew O'Shaughnessy",
+  "year": 2013,
+  "period": "1763–1783",
+  "pages": 400
+ },
+ {
+  "n": 44,
+  "era": 3,
+  "type": "Nonfiction",
+  "title": "The Indian World of George Washington",
+  "author": "Colin G. Calloway",
+  "year": 2018,
+  "period": "1732–1799",
+  "pages": 550
+ },
+ {
+  "n": 45,
   "era": 3,
   "type": "Nonfiction",
   "title": "Liberty's Exiles: American Loyalists in the Revolutionary World",
@@ -490,7 +450,37 @@
   "pages": 450
  },
  {
-  "n": 50,
+  "n": 46,
+  "era": 3,
+  "type": "Biography",
+  "title": "Abigail Adams",
+  "author": "Woody Holton",
+  "year": 2009,
+  "period": "1744–1818",
+  "pages": 450
+ },
+ {
+  "n": 47,
+  "era": 3,
+  "type": "Biography",
+  "title": "Martha Washington: An American Life",
+  "author": "Patricia Brady",
+  "year": 2005,
+  "period": "1731–1802",
+  "pages": 300
+ },
+ {
+  "n": 48,
+  "era": 3,
+  "type": "Nonfiction",
+  "title": "The Quartet: Orchestrating the Second American Revolution, 1783–1789",
+  "author": "Joseph J. Ellis",
+  "year": 2015,
+  "period": "1783–1789",
+  "pages": 300
+ },
+ {
+  "n": 49,
   "era": 3,
   "type": "Nonfiction",
   "title": "The Summer of 1787: The Men Who Invented the Constitution",
@@ -500,7 +490,27 @@
   "pages": 350
  },
  {
+  "n": 50,
+  "era": 3,
+  "type": "Biography",
+  "title": "John Adams",
+  "author": "David McCullough",
+  "year": 2001,
+  "period": "1735–1826",
+  "pages": 750
+ },
+ {
   "n": 51,
+  "era": 4,
+  "type": "Nonfiction",
+  "title": "Empire of Liberty: A History of the Early Republic, 1789–1815",
+  "author": "Gordon S. Wood",
+  "year": 2009,
+  "period": "1789–1815",
+  "pages": 750
+ },
+ {
+  "n": 52,
   "era": 4,
   "type": "Nonfiction",
   "title": "Founding Brothers: The Revolutionary Generation",
@@ -510,7 +520,7 @@
   "pages": 250
  },
  {
-  "n": 52,
+  "n": 53,
   "era": 4,
   "type": "Biography",
   "title": "Alexander Hamilton",
@@ -520,17 +530,17 @@
   "pages": 800
  },
  {
-  "n": 53,
+  "n": 54,
   "era": 4,
   "type": "Nonfiction",
-  "title": "The Pioneers: The Heroic Story of the Settlers Who Brought the American Ideal West",
-  "author": "David McCullough",
-  "year": 2019,
-  "period": "1787–1830s",
-  "pages": 350
+  "title": "The Hamilton Scheme: An Epic Tale of Money and Power in the American Founding",
+  "author": "William Hogeland",
+  "year": 2024,
+  "period": "1780s–1830s",
+  "pages": 550
  },
  {
-  "n": 54,
+  "n": 55,
   "era": 4,
   "type": "Nonfiction",
   "title": "Never Caught: The Washingtons' Relentless Pursuit of Their Runaway Slave, Ona Judge",
@@ -540,17 +550,17 @@
   "pages": 250
  },
  {
-  "n": 55,
+  "n": 56,
   "era": 4,
-  "type": "Nonfiction",
-  "title": "A Magnificent Catastrophe: The Tumultuous Election of 1800",
-  "author": "Edward J. Larson",
-  "year": 2007,
-  "period": "1796–1801",
-  "pages": 350
+  "type": "Biography",
+  "title": "American Sphinx: The Character of Thomas Jefferson",
+  "author": "Joseph J. Ellis",
+  "year": 1997,
+  "period": "1743–1826",
+  "pages": 440
  },
  {
-  "n": 56,
+  "n": 57,
   "era": 4,
   "type": "Biography",
   "title": "Thomas Jefferson: The Art of Power",
@@ -560,17 +570,37 @@
   "pages": 750
  },
  {
-  "n": 57,
+  "n": 58,
   "era": 4,
   "type": "Nonfiction",
-  "title": "Astoria: John Jacob Astor and Thomas Jefferson's Lost Pacific Empire",
-  "author": "Peter Stark",
-  "year": 2014,
-  "period": "1803–1813",
-  "pages": 400
+  "title": "Friends Divided: John Adams and Thomas Jefferson",
+  "author": "Gordon S. Wood",
+  "year": 2017,
+  "period": "1775–1826",
+  "pages": 500
  },
  {
-  "n": 58,
+  "n": 59,
+  "era": 4,
+  "type": "Biography",
+  "title": "Without Precedent: Chief Justice John Marshall and His Times",
+  "author": "Joel Richard Paul",
+  "year": 2018,
+  "period": "1755–1835",
+  "pages": 500
+ },
+ {
+  "n": 60,
+  "era": 4,
+  "type": "Nonfiction",
+  "title": "The Pioneers: The Heroic Story of the Settlers Who Brought the American Ideal West",
+  "author": "David McCullough",
+  "year": 2019,
+  "period": "1787–1830s",
+  "pages": 350
+ },
+ {
+  "n": 61,
   "era": 4,
   "type": "Biography",
   "title": "Undaunted Courage: Meriwether Lewis, Thomas Jefferson, and the Opening of the American West",
@@ -580,64 +610,34 @@
   "pages": 500
  },
  {
-  "n": 59,
-  "era": 4,
-  "type": "Nonfiction",
-  "title": "Most Blessed of the Patriarchs: Thomas Jefferson and the Empire of the Imagination",
-  "author": "Annette Gordon-Reed and Peter S. Onuf",
-  "year": 2016,
-  "period": "1743–1826",
-  "pages": 400
- },
- {
-  "n": 60,
-  "era": 4,
-  "type": "Nonfiction",
-  "title": "The Civil War of 1812",
-  "author": "Alan Taylor",
-  "year": 2010,
-  "period": "1812–1815",
-  "pages": 550
- },
- {
-  "n": 61,
-  "era": 4,
-  "type": "Nonfiction",
-  "title": "The Burning of Washington: The British Invasion of 1814",
-  "author": "Anthony S. Pitch",
-  "year": 1998,
-  "period": "1814",
-  "pages": 300
- },
- {
   "n": 62,
   "era": 4,
   "type": "Nonfiction",
-  "title": "A Slave in the White House: Paul Jennings and the Madisons",
-  "author": "Elizabeth Dowling Taylor",
-  "year": 2012,
-  "period": "1799–1874",
-  "pages": 300
+  "title": "Astoria: John Jacob Astor and Thomas Jefferson's Lost Pacific Empire",
+  "author": "Peter Stark",
+  "year": 2014,
+  "period": "1803–1813",
+  "pages": 400
  },
  {
   "n": 63,
   "era": 4,
-  "type": "Biography",
-  "title": "Fallen Founder: The Life of Aaron Burr",
-  "author": "Nancy Isenberg",
-  "year": 2007,
-  "period": "1756–1836",
-  "pages": 450
+  "type": "Nonfiction",
+  "title": "Six Frigates: The Epic History of the Founding of the U.S. Navy",
+  "author": "Ian W. Toll",
+  "year": 2006,
+  "period": "1794–1815",
+  "pages": 550
  },
  {
   "n": 64,
   "era": 4,
-  "type": "Nonfiction",
-  "title": "Friends Divided: John Adams and Thomas Jefferson",
-  "author": "Gordon S. Wood",
-  "year": 2017,
-  "period": "1775–1826",
-  "pages": 500
+  "type": "Biography",
+  "title": "James Madison: A Life Reconsidered",
+  "author": "Lynne Cheney",
+  "year": 2014,
+  "period": "1751–1836",
+  "pages": 550
  },
  {
   "n": 65,
@@ -653,6 +653,16 @@
   "n": 66,
   "era": 4,
   "type": "Nonfiction",
+  "title": "The Civil War of 1812",
+  "author": "Alan Taylor",
+  "year": 2010,
+  "period": "1812–1815",
+  "pages": 550
+ },
+ {
+  "n": 67,
+  "era": 4,
+  "type": "Nonfiction",
   "title": "Wedding of the Waters: The Erie Canal and the Making of a Great Nation",
   "author": "Peter L. Bernstein",
   "year": 2005,
@@ -660,44 +670,34 @@
   "pages": 450
  },
  {
-  "n": 67,
-  "era": 4,
-  "type": "Biography",
-  "title": "James Madison: A Life Reconsidered",
-  "author": "Lynne Cheney",
-  "year": 2014,
-  "period": "1751–1836",
-  "pages": 550
- },
- {
   "n": 68,
   "era": 4,
-  "type": "Nonfiction",
-  "title": "Empire of Liberty: A History of the Early Republic, 1789–1815",
-  "author": "Gordon S. Wood",
-  "year": 2009,
-  "period": "1789–1815",
+  "type": "Biography",
+  "title": "James Monroe: A Life",
+  "author": "Tim McGrath",
+  "year": 2020,
+  "period": "1758–1831",
   "pages": 750
  },
  {
   "n": 69,
   "era": 5,
   "type": "Nonfiction",
-  "title": "The Trail of Tears: The Rise and Fall of the Cherokee Nation",
-  "author": "John Ehle",
-  "year": 1988,
-  "period": "1790s–1839",
+  "title": "Leviathan: The History of Whaling in America",
+  "author": "Eric Jay Dolin",
+  "year": 2007,
+  "period": "1600s–1920s",
   "pages": 450
  },
  {
   "n": 70,
   "era": 5,
   "type": "Nonfiction",
-  "title": "The Fires of Jubilee: Nat Turner's Fierce Rebellion",
-  "author": "Stephen B. Oates",
-  "year": 1975,
-  "period": "1831",
-  "pages": 200
+  "title": "The Half Has Never Been Told: Slavery and the Making of American Capitalism",
+  "author": "Edward E. Baptist",
+  "year": 2014,
+  "period": "1783–1860",
+  "pages": 500
  },
  {
   "n": 71,
@@ -723,44 +723,34 @@
   "n": 73,
   "era": 5,
   "type": "Nonfiction",
-  "title": "The Field of Blood: Violence in Congress and the Road to Civil War",
-  "author": "Joanne B. Freeman",
-  "year": 2018,
-  "period": "1830s–1860",
-  "pages": 400
+  "title": "The Trail of Tears: The Rise and Fall of the Cherokee Nation",
+  "author": "John Ehle",
+  "year": 1988,
+  "period": "1790s–1839",
+  "pages": 450
  },
  {
   "n": 74,
   "era": 5,
   "type": "Nonfiction",
-  "title": "The Half Has Never Been Told: Slavery and the Making of American Capitalism",
-  "author": "Edward E. Baptist",
-  "year": 2014,
-  "period": "1783–1860",
-  "pages": 500
+  "title": "Dreams of El Dorado: A History of the American West",
+  "author": "H. W. Brands",
+  "year": 2019,
+  "period": "1800s–1890s",
+  "pages": 520
  },
  {
   "n": 75,
   "era": 5,
   "type": "Nonfiction",
-  "title": "Bound for Canaan: The Underground Railroad and the War for the Soul of America",
-  "author": "Fergus M. Bordewich",
-  "year": 2005,
-  "period": "1800–1860",
-  "pages": 500
+  "title": "Sea of Glory: America's Voyage of Discovery, the U.S. Exploring Expedition, 1838–1842",
+  "author": "Nathaniel Philbrick",
+  "year": 2001,
+  "period": "1838–1842",
+  "pages": 450
  },
  {
   "n": 76,
-  "era": 5,
-  "type": "Biography",
-  "title": "Blood and Thunder: The Epic Story of Kit Carson and the Conquest of the American West",
-  "author": "Hampton Sides",
-  "year": 2006,
-  "period": "1809–1868",
-  "pages": 500
- },
- {
-  "n": 77,
   "era": 5,
   "type": "Nonfiction",
   "title": "Forget the Alamo: The Rise and Fall of an American Myth",
@@ -770,7 +760,7 @@
   "pages": 350
  },
  {
-  "n": 78,
+  "n": 77,
   "era": 5,
   "type": "Nonfiction",
   "title": "Empire of the Summer Moon",
@@ -780,27 +770,17 @@
   "pages": 350
  },
  {
+  "n": 78,
+  "era": 5,
+  "type": "Biography",
+  "title": "Blood and Thunder: The Epic Story of Kit Carson and the Conquest of the American West",
+  "author": "Hampton Sides",
+  "year": 2006,
+  "period": "1809–1868",
+  "pages": 500
+ },
+ {
   "n": 79,
-  "era": 5,
-  "type": "Nonfiction",
-  "title": "Not for Ourselves Alone: The Story of Elizabeth Cady Stanton and Susan B. Anthony",
-  "author": "Geoffrey C. Ward",
-  "year": 1999,
-  "period": "1840–1906",
-  "pages": 300
- },
- {
-  "n": 80,
-  "era": 5,
-  "type": "Nonfiction",
-  "title": "The Oregon Trail: A New American Journey",
-  "author": "Rinker Buck",
-  "year": 2015,
-  "period": "1840s (and today)",
-  "pages": 450
- },
- {
-  "n": 81,
   "era": 5,
   "type": "Nonfiction",
   "title": "The Indifferent Stars Above: The Harrowing Saga of the Donner Party",
@@ -810,7 +790,7 @@
   "pages": 300
  },
  {
-  "n": 82,
+  "n": 80,
   "era": 5,
   "type": "Nonfiction",
   "title": "A Wicked War: Polk, Clay, Lincoln, and the 1846 U.S. Invasion of Mexico",
@@ -820,24 +800,44 @@
   "pages": 350
  },
  {
+  "n": 81,
+  "era": 5,
+  "type": "Nonfiction",
+  "title": "The Rush: California Gold, the Civil War, and the Making of the Modern World",
+  "author": "Nathaniel Philbrick",
+  "year": 2026,
+  "period": "1848–1861",
+  "pages": 464
+ },
+ {
+  "n": 82,
+  "era": 5,
+  "type": "Nonfiction",
+  "title": "Not for Ourselves Alone: The Story of Elizabeth Cady Stanton and Susan B. Anthony",
+  "author": "Geoffrey C. Ward",
+  "year": 1999,
+  "period": "1840–1906",
+  "pages": 300
+ },
+ {
   "n": 83,
   "era": 5,
   "type": "Nonfiction",
-  "title": "The Age of Gold: The California Gold Rush and the New American Dream",
-  "author": "H. W. Brands",
-  "year": 2002,
-  "period": "1848–1855",
-  "pages": 550
+  "title": "Bound for Canaan: The Underground Railroad and the War for the Soul of America",
+  "author": "Fergus M. Bordewich",
+  "year": 2005,
+  "period": "1800–1860",
+  "pages": 500
  },
  {
   "n": 84,
   "era": 5,
-  "type": "Nonfiction",
-  "title": "Leviathan: The History of Whaling in America",
-  "author": "Eric Jay Dolin",
-  "year": 2007,
-  "period": "1600s–1920s",
-  "pages": 450
+  "type": "Biography",
+  "title": "Bound for the Promised Land: Harriet Tubman: Portrait of an American Hero",
+  "author": "Kate Clifford Larson",
+  "year": 2004,
+  "period": "1822–1913",
+  "pages": 350
  },
  {
   "n": 85,
@@ -852,12 +852,12 @@
  {
   "n": 86,
   "era": 5,
-  "type": "Biography",
-  "title": "Bound for the Promised Land: Harriet Tubman: Portrait of an American Hero",
-  "author": "Kate Clifford Larson",
-  "year": 2004,
-  "period": "1822–1913",
-  "pages": 350
+  "type": "Nonfiction",
+  "title": "The Field of Blood: Violence in Congress and the Road to Civil War",
+  "author": "Joanne B. Freeman",
+  "year": 2018,
+  "period": "1830s–1860",
+  "pages": 400
  },
  {
   "n": 87,
@@ -882,16 +882,6 @@
  {
   "n": 89,
   "era": 6,
-  "type": "Nonfiction",
-  "title": "The Civil War: A Narrative, Vol. 1: Fort Sumter to Perryville",
-  "author": "Shelby Foote",
-  "year": 1958,
-  "period": "1861–1862",
-  "pages": 850
- },
- {
-  "n": 90,
-  "era": 6,
   "type": "Biography",
   "title": "Team of Rivals: The Political Genius of Abraham Lincoln",
   "author": "Doris Kearns Goodwin",
@@ -900,107 +890,7 @@
   "pages": 750
  },
  {
-  "n": 91,
-  "era": 6,
-  "type": "Nonfiction",
-  "title": "Landscape Turned Red: The Battle of Antietam",
-  "author": "Stephen W. Sears",
-  "year": 1983,
-  "period": "1862",
-  "pages": 400
- },
- {
-  "n": 92,
-  "era": 6,
-  "type": "Nonfiction",
-  "title": "Tried by War: Abraham Lincoln as Commander in Chief",
-  "author": "James M. McPherson",
-  "year": 2008,
-  "period": "1861–1865",
-  "pages": 350
- },
- {
-  "n": 93,
-  "era": 6,
-  "type": "Nonfiction",
-  "title": "For Cause and Comrades: Why Men Fought in the Civil War",
-  "author": "James M. McPherson",
-  "year": 1997,
-  "period": "1861–1865",
-  "pages": 250
- },
- {
-  "n": 94,
-  "era": 6,
-  "type": "Nonfiction",
-  "title": "Iron Dawn: The Monitor, the Merrimack, and the Civil War Sea Battle That Changed History",
-  "author": "Richard Snow",
-  "year": 2016,
-  "period": "1862",
-  "pages": 300
- },
- {
-  "n": 95,
-  "era": 6,
-  "type": "Biography",
-  "title": "Rebel Yell: The Violence, Passion, and Redemption of Stonewall Jackson",
-  "author": "S. C. Gwynne",
-  "year": 2014,
-  "period": "1824–1863",
-  "pages": 600
- },
- {
-  "n": 96,
-  "era": 6,
-  "type": "Nonfiction",
-  "title": "Mr. Lincoln's Army",
-  "author": "Bruce Catton",
-  "year": 1951,
-  "period": "1861–1862",
-  "pages": 350
- },
- {
-  "n": 97,
-  "era": 6,
-  "type": "Nonfiction",
-  "title": "The Civil War: A Narrative, Vol. 2: Fredericksburg to Meridian",
-  "author": "Shelby Foote",
-  "year": 1963,
-  "period": "1862–1864",
-  "pages": 1000
- },
- {
-  "n": 98,
-  "era": 6,
-  "type": "Nonfiction",
-  "title": "Gettysburg: The Last Invasion",
-  "author": "Allen C. Guelzo",
-  "year": 2013,
-  "period": "1863",
-  "pages": 600
- },
- {
-  "n": 99,
-  "era": 6,
-  "type": "Nonfiction",
-  "title": "Lincoln at Gettysburg: The Words That Remade America",
-  "author": "Garry Wills",
-  "year": 1992,
-  "period": "1863",
-  "pages": 300
- },
- {
-  "n": 100,
-  "era": 6,
-  "type": "Nonfiction",
-  "title": "This Republic of Suffering: Death and the American Civil War",
-  "author": "Drew Gilpin Faust",
-  "year": 2008,
-  "period": "1861–1865",
-  "pages": 350
- },
- {
-  "n": 101,
+  "n": 90,
   "era": 6,
   "type": "Nonfiction",
   "title": "The Fiery Trial: Abraham Lincoln and American Slavery",
@@ -1010,7 +900,87 @@
   "pages": 450
  },
  {
-  "n": 102,
+  "n": 91,
+  "era": 6,
+  "type": "Nonfiction",
+  "title": "Tried by War: Abraham Lincoln as Commander in Chief",
+  "author": "James M. McPherson",
+  "year": 2008,
+  "period": "1861–1865",
+  "pages": 350
+ },
+ {
+  "n": 92,
+  "era": 6,
+  "type": "Nonfiction",
+  "title": "The Civil War: A Narrative, Vol. 1: Fort Sumter to Perryville",
+  "author": "Shelby Foote",
+  "year": 1958,
+  "period": "1861–1862",
+  "pages": 850
+ },
+ {
+  "n": 93,
+  "era": 6,
+  "type": "Nonfiction",
+  "title": "The Civil War: A Narrative, Vol. 2: Fredericksburg to Meridian",
+  "author": "Shelby Foote",
+  "year": 1963,
+  "period": "1862–1864",
+  "pages": 1000
+ },
+ {
+  "n": 94,
+  "era": 6,
+  "type": "Nonfiction",
+  "title": "The Civil War: A Narrative, Vol. 3: Red River to Appomattox",
+  "author": "Shelby Foote",
+  "year": 1974,
+  "period": "1864–1865",
+  "pages": 1100
+ },
+ {
+  "n": 95,
+  "era": 6,
+  "type": "Nonfiction",
+  "title": "Mr. Lincoln's Army",
+  "author": "Bruce Catton",
+  "year": 1951,
+  "period": "1861–1862",
+  "pages": 350
+ },
+ {
+  "n": 96,
+  "era": 6,
+  "type": "Biography",
+  "title": "Rebel Yell: The Violence, Passion, and Redemption of Stonewall Jackson",
+  "author": "S. C. Gwynne",
+  "year": 2014,
+  "period": "1824–1863",
+  "pages": 600
+ },
+ {
+  "n": 97,
+  "era": 6,
+  "type": "Nonfiction",
+  "title": "Iron Dawn: The Monitor, the Merrimack, and the Civil War Sea Battle That Changed History",
+  "author": "Richard Snow",
+  "year": 2016,
+  "period": "1862",
+  "pages": 300
+ },
+ {
+  "n": 98,
+  "era": 6,
+  "type": "Nonfiction",
+  "title": "Landscape Turned Red: The Battle of Antietam",
+  "author": "Stephen W. Sears",
+  "year": 1983,
+  "period": "1862",
+  "pages": 400
+ },
+ {
+  "n": 99,
   "era": 6,
   "type": "Nonfiction",
   "title": "Vicksburg, 1863",
@@ -1020,17 +990,37 @@
   "pages": 500
  },
  {
-  "n": 103,
+  "n": 100,
   "era": 6,
-  "type": "Biography",
-  "title": "Frederick Douglass",
-  "author": "William S. McFeely",
-  "year": 1991,
-  "period": "1818–1895",
-  "pages": 500
+  "type": "Nonfiction",
+  "title": "Gettysburg: The Last Invasion",
+  "author": "Allen C. Guelzo",
+  "year": 2013,
+  "period": "1863",
+  "pages": 600
  },
  {
-  "n": 104,
+  "n": 101,
+  "era": 6,
+  "type": "Nonfiction",
+  "title": "Lincoln at Gettysburg: The Words That Remade America",
+  "author": "Garry Wills",
+  "year": 1992,
+  "period": "1863",
+  "pages": 300
+ },
+ {
+  "n": 102,
+  "era": 6,
+  "type": "Nonfiction",
+  "title": "For Cause and Comrades: Why Men Fought in the Civil War",
+  "author": "James M. McPherson",
+  "year": 1997,
+  "period": "1861–1865",
+  "pages": 250
+ },
+ {
+  "n": 103,
   "era": 6,
   "type": "Nonfiction",
   "title": "The Slaves' War: The Civil War in the Words of Former Slaves",
@@ -1040,14 +1030,24 @@
   "pages": 400
  },
  {
-  "n": 105,
+  "n": 104,
   "era": 6,
   "type": "Biography",
-  "title": "Grant",
-  "author": "Ron Chernow",
-  "year": 2017,
-  "period": "1822–1885",
-  "pages": 1050
+  "title": "Frederick Douglass",
+  "author": "William S. McFeely",
+  "year": 1991,
+  "period": "1818–1895",
+  "pages": 500
+ },
+ {
+  "n": 105,
+  "era": 6,
+  "type": "Nonfiction",
+  "title": "This Republic of Suffering: Death and the American Civil War",
+  "author": "Drew Gilpin Faust",
+  "year": 2008,
+  "period": "1861–1865",
+  "pages": 350
  },
  {
   "n": 106,
@@ -1063,21 +1063,21 @@
   "n": 107,
   "era": 6,
   "type": "Nonfiction",
-  "title": "Marching Through Georgia: The Story of Soldiers and Civilians During Sherman's Campaign",
-  "author": "Lee Kennett",
-  "year": 1995,
+  "title": "Hymns of the Republic: The Story of the Final Year of the American Civil War",
+  "author": "S. C. Gwynne",
+  "year": 2019,
   "period": "1864–1865",
-  "pages": 350
+  "pages": 400
  },
  {
   "n": 108,
   "era": 6,
-  "type": "Nonfiction",
-  "title": "The Civil War: A Narrative, Vol. 3: Red River to Appomattox",
-  "author": "Shelby Foote",
-  "year": 1974,
-  "period": "1864–1865",
-  "pages": 1100
+  "type": "Biography",
+  "title": "Grant",
+  "author": "Ron Chernow",
+  "year": 2017,
+  "period": "1822–1885",
+  "pages": 1050
  },
  {
   "n": 109,
@@ -1113,21 +1113,21 @@
   "n": 112,
   "era": 7,
   "type": "Nonfiction",
-  "title": "Fraud of the Century: Rutherford B. Hayes, Samuel Tilden, and the Stolen Election of 1876",
-  "author": "Roy Morris Jr.",
-  "year": 2003,
-  "period": "1876–1877",
+  "title": "The Day Freedom Died: The Colfax Massacre, the Supreme Court, and the Betrayal of Reconstruction",
+  "author": "Charles Lane",
+  "year": 2008,
+  "period": "1873–1876",
   "pages": 300
  },
  {
   "n": 113,
   "era": 7,
   "type": "Nonfiction",
-  "title": "Bury My Heart at Wounded Knee",
-  "author": "Dee Brown",
-  "year": 1970,
-  "period": "1860–1890",
-  "pages": 450
+  "title": "Fraud of the Century: Rutherford B. Hayes, Samuel Tilden, and the Stolen Election of 1876",
+  "author": "Roy Morris Jr.",
+  "year": 2003,
+  "period": "1876–1877",
+  "pages": 300
  },
  {
   "n": 114,
@@ -1143,11 +1143,11 @@
   "n": 115,
   "era": 7,
   "type": "Nonfiction",
-  "title": "The Great Bridge: The Epic Story of the Building of the Brooklyn Bridge",
-  "author": "David McCullough",
-  "year": 1972,
-  "period": "1869–1883",
-  "pages": 600
+  "title": "Bury My Heart at Wounded Knee",
+  "author": "Dee Brown",
+  "year": 1970,
+  "period": "1860–1890",
+  "pages": 450
  },
  {
   "n": 116,
@@ -1162,16 +1162,6 @@
  {
   "n": 117,
   "era": 7,
-  "type": "Nonfiction",
-  "title": "The Day Freedom Died: The Colfax Massacre, the Supreme Court, and the Betrayal of Reconstruction",
-  "author": "Charles Lane",
-  "year": 2008,
-  "period": "1873–1876",
-  "pages": 300
- },
- {
-  "n": 118,
-  "era": 7,
   "type": "Biography",
   "title": "Custer's Trials: A Life on the Frontier of a New America",
   "author": "T. J. Stiles",
@@ -1180,7 +1170,7 @@
   "pages": 500
  },
  {
-  "n": 119,
+  "n": 118,
   "era": 7,
   "type": "Nonfiction",
   "title": "Tombstone: The Earp Brothers, Doc Holliday, and the Vendetta Ride from Hell",
@@ -1188,6 +1178,16 @@
   "year": 2020,
   "period": "1879–1882",
   "pages": 350
+ },
+ {
+  "n": 119,
+  "era": 7,
+  "type": "Nonfiction",
+  "title": "The Great Bridge: The Epic Story of the Building of the Brooklyn Bridge",
+  "author": "David McCullough",
+  "year": 1972,
+  "period": "1869–1883",
+  "pages": 600
  },
  {
   "n": 120,
@@ -1203,24 +1203,14 @@
   "n": 121,
   "era": 7,
   "type": "Nonfiction",
-  "title": "Death in the Haymarket",
-  "author": "James Green",
-  "year": 2006,
-  "period": "1886",
-  "pages": 350
- },
- {
-  "n": 122,
-  "era": 7,
-  "type": "Biography",
-  "title": "Mornings on Horseback",
-  "author": "David McCullough",
-  "year": 1981,
-  "period": "1858–1886",
+  "title": "Driven Out: The Forgotten War Against Chinese Americans",
+  "author": "Jean Pfaelzer",
+  "year": 2007,
+  "period": "1850s–1890s",
   "pages": 400
  },
  {
-  "n": 123,
+  "n": 122,
   "era": 7,
   "type": "Biography",
   "title": "Mark Twain",
@@ -1228,6 +1218,16 @@
   "year": 2025,
   "period": "1835–1910",
   "pages": 1200
+ },
+ {
+  "n": 123,
+  "era": 7,
+  "type": "Biography",
+  "title": "Mornings on Horseback",
+  "author": "David McCullough",
+  "year": 1981,
+  "period": "1858–1886",
+  "pages": 400
  },
  {
   "n": 124,
@@ -1242,6 +1242,26 @@
  {
   "n": 125,
   "era": 7,
+  "type": "Biography",
+  "title": "Titan: The Life of John D. Rockefeller, Sr.",
+  "author": "Ron Chernow",
+  "year": 1998,
+  "period": "1839–1937",
+  "pages": 780
+ },
+ {
+  "n": 126,
+  "era": 7,
+  "type": "Nonfiction",
+  "title": "Death in the Haymarket",
+  "author": "James Green",
+  "year": 2006,
+  "period": "1886",
+  "pages": 350
+ },
+ {
+  "n": 127,
+  "era": 7,
   "type": "Nonfiction",
   "title": "The Johnstown Flood",
   "author": "David McCullough",
@@ -1250,17 +1270,17 @@
   "pages": 300
  },
  {
-  "n": 126,
+  "n": 128,
   "era": 7,
   "type": "Nonfiction",
-  "title": "Eighty Days: Nellie Bly and Elizabeth Bisland's History-Making Race Around the World",
-  "author": "Matthew Goodman",
-  "year": 2013,
-  "period": "1889–1890",
-  "pages": 450
+  "title": "The Age of Acrimony: How Americans Fought to Fix Their Democracy, 1865–1915",
+  "author": "Jon Grinspan",
+  "year": 2021,
+  "period": "1865–1915",
+  "pages": 384
  },
  {
-  "n": 127,
+  "n": 129,
   "era": 7,
   "type": "Nonfiction",
   "title": "Separate: The Story of Plessy v. Ferguson and America's Journey from Slavery to Segregation",
@@ -1268,26 +1288,6 @@
   "year": 2019,
   "period": "1865–1896",
   "pages": 600
- },
- {
-  "n": 128,
-  "era": 7,
-  "type": "Nonfiction",
-  "title": "The Tycoons: How Andrew Carnegie, John D. Rockefeller, Jay Gould, and J. P. Morgan Invented the American Supereconomy",
-  "author": "Charles R. Morris",
-  "year": 2005,
-  "period": "1860s–1900s",
-  "pages": 350
- },
- {
-  "n": 129,
-  "era": 7,
-  "type": "Nonfiction",
-  "title": "Driven Out: The Forgotten War Against Chinese Americans",
-  "author": "Jean Pfaelzer",
-  "year": 2007,
-  "period": "1850s–1890s",
-  "pages": 400
  },
  {
   "n": 130,
@@ -1303,16 +1303,6 @@
   "n": 131,
   "era": 7,
   "type": "Nonfiction",
-  "title": "Overthrow: America's Century of Regime Change from Hawaii to Iraq",
-  "author": "Stephen Kinzer",
-  "year": 2006,
-  "period": "1893–2003",
-  "pages": 350
- },
- {
-  "n": 132,
-  "era": 7,
-  "type": "Nonfiction",
   "title": "Wilmington's Lie: The Murderous Coup of 1898 and the Rise of White Supremacy",
   "author": "David Zucchino",
   "year": 2020,
@@ -1320,17 +1310,17 @@
   "pages": 350
  },
  {
-  "n": 133,
-  "era": 8,
+  "n": 132,
+  "era": 7,
   "type": "Nonfiction",
-  "title": "The Imperial Cruise: A Secret History of Empire and War",
-  "author": "James Bradley",
-  "year": 2009,
-  "period": "1905",
+  "title": "Overthrow: America's Century of Regime Change from Hawaii to Iraq",
+  "author": "Stephen Kinzer",
+  "year": 2006,
+  "period": "1893–2003",
   "pages": 350
  },
  {
-  "n": 134,
+  "n": 133,
   "era": 8,
   "type": "Nonfiction",
   "title": "The Poison Squad: One Chemist's Single-Minded Crusade for Food Safety at the Turn of the Twentieth Century",
@@ -1340,7 +1330,7 @@
   "pages": 350
  },
  {
-  "n": 135,
+  "n": 134,
   "era": 8,
   "type": "Biography",
   "title": "Theodore Rex",
@@ -1350,7 +1340,7 @@
   "pages": 750
  },
  {
-  "n": 136,
+  "n": 135,
   "era": 8,
   "type": "Nonfiction",
   "title": "The Big Burn: Teddy Roosevelt and the Fire That Saved America",
@@ -1360,27 +1350,7 @@
   "pages": 300
  },
  {
-  "n": 137,
-  "era": 8,
-  "type": "Nonfiction",
-  "title": "Triangle: The Fire That Changed America",
-  "author": "David von Drehle",
-  "year": 2003,
-  "period": "1911",
-  "pages": 350
- },
- {
-  "n": 138,
-  "era": 8,
-  "type": "Nonfiction",
-  "title": "The Path Between the Seas: The Creation of the Panama Canal",
-  "author": "David McCullough",
-  "year": 1977,
-  "period": "1870–1914",
-  "pages": 700
- },
- {
-  "n": 139,
+  "n": 136,
   "era": 8,
   "type": "Biography",
   "title": "The Wright Brothers",
@@ -1390,17 +1360,37 @@
   "pages": 300
  },
  {
-  "n": 140,
+  "n": 137,
   "era": 8,
   "type": "Nonfiction",
-  "title": "Dead Wake: The Last Crossing of the Lusitania",
-  "author": "Erik Larson",
-  "year": 2015,
-  "period": "1915",
-  "pages": 400
+  "title": "The Path Between the Seas: The Creation of the Panama Canal",
+  "author": "David McCullough",
+  "year": 1977,
+  "period": "1870–1914",
+  "pages": 700
  },
  {
-  "n": 141,
+  "n": 138,
+  "era": 8,
+  "type": "Nonfiction",
+  "title": "Triangle: The Fire That Changed America",
+  "author": "David von Drehle",
+  "year": 2003,
+  "period": "1911",
+  "pages": 350
+ },
+ {
+  "n": 139,
+  "era": 8,
+  "type": "Nonfiction",
+  "title": "The River of Doubt: Theodore Roosevelt's Darkest Journey",
+  "author": "Candice Millard",
+  "year": 2005,
+  "period": "1913–1914",
+  "pages": 420
+ },
+ {
+  "n": 140,
   "era": 8,
   "type": "Biography",
   "title": "The People's Tycoon: Henry Ford and the American Century",
@@ -1410,14 +1400,24 @@
   "pages": 650
  },
  {
+  "n": 141,
+  "era": 8,
+  "type": "Biography",
+  "title": "The Moralist: Woodrow Wilson and the World He Made",
+  "author": "Patricia O'Toole",
+  "year": 2018,
+  "period": "1856–1924",
+  "pages": 650
+ },
+ {
   "n": 142,
   "era": 8,
   "type": "Nonfiction",
-  "title": "The Warmth of Other Suns: The Epic Story of America's Great Migration",
-  "author": "Isabel Wilkerson",
-  "year": 2010,
-  "period": "1915–1970",
-  "pages": 550
+  "title": "Dead Wake: The Last Crossing of the Lusitania",
+  "author": "Erik Larson",
+  "year": 2015,
+  "period": "1915",
+  "pages": 400
  },
  {
   "n": 143,
@@ -1432,20 +1432,20 @@
  {
   "n": 144,
   "era": 8,
-  "type": "Biography",
-  "title": "The Moralist: Woodrow Wilson and the World He Made",
-  "author": "Patricia O'Toole",
-  "year": 2018,
-  "period": "1856–1924",
-  "pages": 650
+  "type": "Nonfiction",
+  "title": "Harlem's Hell Fighters: The African-American 369th Infantry in World War I",
+  "author": "Stephen L. Harris",
+  "year": 2003,
+  "period": "1917–1919",
+  "pages": 300
  },
  {
   "n": 145,
   "era": 8,
   "type": "Nonfiction",
-  "title": "Harlem's Hell Fighters: The African-American 369th Infantry in World War I",
-  "author": "Stephen L. Harris",
-  "year": 2003,
+  "title": "The Hello Girls: America's First Women Soldiers",
+  "author": "Elizabeth Cobbs",
+  "year": 2017,
   "period": "1917–1919",
   "pages": 300
  },
@@ -1463,16 +1463,6 @@
   "n": 147,
   "era": 8,
   "type": "Nonfiction",
-  "title": "The Hello Girls: America's First Women Soldiers",
-  "author": "Elizabeth Cobbs",
-  "year": 2017,
-  "period": "1917–1919",
-  "pages": 300
- },
- {
-  "n": 148,
-  "era": 8,
-  "type": "Nonfiction",
   "title": "Red Summer: The Summer of 1919 and the Awakening of Black America",
   "author": "Cameron McWhirter",
   "year": 2011,
@@ -1480,7 +1470,27 @@
   "pages": 350
  },
  {
+  "n": 148,
+  "era": 8,
+  "type": "Nonfiction",
+  "title": "The Warmth of Other Suns: The Epic Story of America's Great Migration",
+  "author": "Isabel Wilkerson",
+  "year": 2010,
+  "period": "1915–1970",
+  "pages": 550
+ },
+ {
   "n": 149,
+  "era": 9,
+  "type": "Nonfiction",
+  "title": "The Burning: Massacre, Destruction, and the Tulsa Race Riot of 1921",
+  "author": "Tim Madigan",
+  "year": 2001,
+  "period": "1921",
+  "pages": 300
+ },
+ {
+  "n": 150,
   "era": 9,
   "type": "Nonfiction",
   "title": "Last Call: The Rise and Fall of Prohibition",
@@ -1490,7 +1500,7 @@
   "pages": 450
  },
  {
-  "n": 150,
+  "n": 151,
   "era": 9,
   "type": "Nonfiction",
   "title": "The Woman's Hour: The Great Fight to Win the Vote",
@@ -1500,7 +1510,7 @@
   "pages": 400
  },
  {
-  "n": 151,
+  "n": 152,
   "era": 9,
   "type": "Nonfiction",
   "title": "When Harlem Was in Vogue",
@@ -1510,7 +1520,7 @@
   "pages": 350
  },
  {
-  "n": 152,
+  "n": 153,
   "era": 9,
   "type": "Nonfiction",
   "title": "Summer for the Gods: The Scopes Trial and America's Continuing Debate over Science and Religion",
@@ -1520,7 +1530,7 @@
   "pages": 300
  },
  {
-  "n": 153,
+  "n": 154,
   "era": 9,
   "type": "Biography",
   "title": "Lindbergh",
@@ -1528,16 +1538,6 @@
   "year": 1998,
   "period": "1902–1974",
   "pages": 600
- },
- {
-  "n": 154,
-  "era": 9,
-  "type": "Nonfiction",
-  "title": "Rising Tide: The Great Mississippi Flood of 1927 and How It Changed America",
-  "author": "John M. Barry",
-  "year": 1997,
-  "period": "1927",
-  "pages": 500
  },
  {
   "n": 155,
@@ -1553,6 +1553,16 @@
   "n": 156,
   "era": 9,
   "type": "Nonfiction",
+  "title": "Rising Tide: The Great Mississippi Flood of 1927 and How It Changed America",
+  "author": "John M. Barry",
+  "year": 1997,
+  "period": "1927",
+  "pages": 500
+ },
+ {
+  "n": 157,
+  "era": 9,
+  "type": "Nonfiction",
   "title": "The Great Crash 1929",
   "author": "John Kenneth Galbraith",
   "year": 1955,
@@ -1560,57 +1570,7 @@
   "pages": 250
  },
  {
-  "n": 157,
-  "era": 9,
-  "type": "Nonfiction",
-  "title": "The Worst Hard Time: The Untold Story of Those Who Survived the Great American Dust Bowl",
-  "author": "Timothy Egan",
-  "year": 2006,
-  "period": "1930s",
-  "pages": 350
- },
- {
   "n": 158,
-  "era": 9,
-  "type": "Nonfiction",
-  "title": "The Defining Moment: FDR's Hundred Days and the Triumph of Hope",
-  "author": "Jonathan Alter",
-  "year": 2006,
-  "period": "1933",
-  "pages": 450
- },
- {
-  "n": 159,
-  "era": 9,
-  "type": "Nonfiction",
-  "title": "The Burning: Massacre, Destruction, and the Tulsa Race Riot of 1921",
-  "author": "Tim Madigan",
-  "year": 2001,
-  "period": "1921",
-  "pages": 300
- },
- {
-  "n": 160,
-  "era": 9,
-  "type": "Biography",
-  "title": "FDR",
-  "author": "Jean Edward Smith",
-  "year": 2007,
-  "period": "1882–1945",
-  "pages": 900
- },
- {
-  "n": 161,
-  "era": 9,
-  "type": "Nonfiction",
-  "title": "The Boys in the Boat",
-  "author": "Daniel James Brown",
-  "year": 2013,
-  "period": "1936",
-  "pages": 400
- },
- {
-  "n": 162,
   "era": 9,
   "type": "Nonfiction",
   "title": "The Forgotten Man: A New History of the Great Depression",
@@ -1620,7 +1580,7 @@
   "pages": 450
  },
  {
-  "n": 163,
+  "n": 159,
   "era": 9,
   "type": "Nonfiction",
   "title": "The Bonus Army: An American Epic",
@@ -1628,6 +1588,46 @@
   "year": 2004,
   "period": "1932",
   "pages": 350
+ },
+ {
+  "n": 160,
+  "era": 9,
+  "type": "Nonfiction",
+  "title": "The Worst Hard Time: The Untold Story of Those Who Survived the Great American Dust Bowl",
+  "author": "Timothy Egan",
+  "year": 2006,
+  "period": "1930s",
+  "pages": 350
+ },
+ {
+  "n": 161,
+  "era": 9,
+  "type": "Nonfiction",
+  "title": "The Defining Moment: FDR's Hundred Days and the Triumph of Hope",
+  "author": "Jonathan Alter",
+  "year": 2006,
+  "period": "1933",
+  "pages": 450
+ },
+ {
+  "n": 162,
+  "era": 9,
+  "type": "Biography",
+  "title": "FDR",
+  "author": "Jean Edward Smith",
+  "year": 2007,
+  "period": "1882–1945",
+  "pages": 900
+ },
+ {
+  "n": 163,
+  "era": 9,
+  "type": "Nonfiction",
+  "title": "The Boys in the Boat",
+  "author": "Daniel James Brown",
+  "year": 2013,
+  "period": "1936",
+  "pages": 400
  },
  {
   "n": 164,
@@ -1642,16 +1642,6 @@
  {
   "n": 165,
   "era": 10,
-  "type": "Nonfiction",
-  "title": "Day of Infamy",
-  "author": "Walter Lord",
-  "year": 1957,
-  "period": "1941",
-  "pages": 250
- },
- {
-  "n": 166,
-  "era": 10,
   "type": "Biography",
   "title": "Franklin and Winston: An Intimate Portrait of an Epic Friendship",
   "author": "Jon Meacham",
@@ -1660,14 +1650,24 @@
   "pages": 450
  },
  {
+  "n": 166,
+  "era": 10,
+  "type": "Biography",
+  "title": "No Ordinary Time: Franklin and Eleanor Roosevelt: The Home Front in World War II",
+  "author": "Doris Kearns Goodwin",
+  "year": 1994,
+  "period": "1940–1945",
+  "pages": 750
+ },
+ {
   "n": 167,
   "era": 10,
   "type": "Nonfiction",
-  "title": "Miracle at Midway",
-  "author": "Gordon W. Prange",
-  "year": 1982,
-  "period": "1942",
-  "pages": 450
+  "title": "Day of Infamy",
+  "author": "Walter Lord",
+  "year": 1957,
+  "period": "1941",
+  "pages": 250
  },
  {
   "n": 168,
@@ -1682,95 +1682,35 @@
  {
   "n": 169,
   "era": 10,
-  "type": "Biography",
-  "title": "American Prometheus: The Triumph and Tragedy of J. Robert Oppenheimer",
-  "author": "Kai Bird and Martin J. Sherwin",
-  "year": 2005,
-  "period": "1904–1967",
-  "pages": 750
+  "type": "Nonfiction",
+  "title": "Pacific Crucible: War at Sea in the Pacific, 1941–1942",
+  "author": "Ian W. Toll",
+  "year": 2012,
+  "period": "1941–1942",
+  "pages": 700
  },
  {
   "n": 170,
   "era": 10,
   "type": "Nonfiction",
-  "title": "An Army at Dawn: The War in North Africa, 1942–1943",
-  "author": "Rick Atkinson",
-  "year": 2002,
-  "period": "1942–1943",
+  "title": "The Conquering Tide: War in the Pacific Islands, 1942–1944",
+  "author": "Ian W. Toll",
+  "year": 2015,
+  "period": "1942–1944",
   "pages": 650
  },
  {
   "n": 171,
   "era": 10,
   "type": "Nonfiction",
-  "title": "Code Girls: The Untold Story of the American Women Code Breakers of World War II",
-  "author": "Liza Mundy",
-  "year": 2017,
-  "period": "1941–1945",
-  "pages": 400
+  "title": "Twilight of the Gods: War in the Western Pacific, 1944–1945",
+  "author": "Ian W. Toll",
+  "year": 2020,
+  "period": "1944–1945",
+  "pages": 900
  },
  {
   "n": 172,
-  "era": 10,
-  "type": "Nonfiction",
-  "title": "Masters of the Air: America's Bomber Boys Who Fought the Air War Against Nazi Germany",
-  "author": "Donald L. Miller",
-  "year": 2006,
-  "period": "1942–1945",
-  "pages": 650
- },
- {
-  "n": 173,
-  "era": 10,
-  "type": "Nonfiction",
-  "title": "The Longest Day",
-  "author": "Cornelius Ryan",
-  "year": 1959,
-  "period": "1944",
-  "pages": 350
- },
- {
-  "n": 174,
-  "era": 10,
-  "type": "Nonfiction",
-  "title": "Band of Brothers",
-  "author": "Stephen E. Ambrose",
-  "year": 1992,
-  "period": "1942–1945",
-  "pages": 350
- },
- {
-  "n": 175,
-  "era": 10,
-  "type": "Biography",
-  "title": "Eisenhower: Soldier and President",
-  "author": "Stephen E. Ambrose",
-  "year": 1990,
-  "period": "1890–1969",
-  "pages": 650
- },
- {
-  "n": 176,
-  "era": 10,
-  "type": "Nonfiction",
-  "title": "The Abandonment of the Jews: America and the Holocaust, 1941–1945",
-  "author": "David S. Wyman",
-  "year": 1984,
-  "period": "1938–1945",
-  "pages": 450
- },
- {
-  "n": 177,
-  "era": 10,
-  "type": "Nonfiction",
-  "title": "Ghost Soldiers",
-  "author": "Hampton Sides",
-  "year": 2001,
-  "period": "1945",
-  "pages": 350
- },
- {
-  "n": 178,
   "era": 10,
   "type": "Nonfiction",
   "title": "Flags of Our Fathers",
@@ -1780,14 +1720,74 @@
   "pages": 350
  },
  {
+  "n": 173,
+  "era": 10,
+  "type": "Biography",
+  "title": "Unbroken: A World War II Story of Survival, Resilience, and Redemption",
+  "author": "Laura Hillenbrand",
+  "year": 2010,
+  "period": "1917–1998",
+  "pages": 450
+ },
+ {
+  "n": 174,
+  "era": 10,
+  "type": "Nonfiction",
+  "title": "The Longest Day",
+  "author": "Cornelius Ryan",
+  "year": 1959,
+  "period": "1944",
+  "pages": 350
+ },
+ {
+  "n": 175,
+  "era": 10,
+  "type": "Nonfiction",
+  "title": "An Army at Dawn: The War in North Africa, 1942–1943",
+  "author": "Rick Atkinson",
+  "year": 2002,
+  "period": "1942–1943",
+  "pages": 650
+ },
+ {
+  "n": 176,
+  "era": 10,
+  "type": "Nonfiction",
+  "title": "The Day of Battle: The War in Sicily and Italy, 1943–1944",
+  "author": "Rick Atkinson",
+  "year": 2007,
+  "period": "1943–1944",
+  "pages": 800
+ },
+ {
+  "n": 177,
+  "era": 10,
+  "type": "Nonfiction",
+  "title": "The Guns at Last Light: The War in Western Europe, 1944–1945",
+  "author": "Rick Atkinson",
+  "year": 2013,
+  "period": "1944–1945",
+  "pages": 900
+ },
+ {
+  "n": 178,
+  "era": 10,
+  "type": "Nonfiction",
+  "title": "Masters of the Air: America's Bomber Boys Who Fought the Air War Against Nazi Germany",
+  "author": "Donald L. Miller",
+  "year": 2006,
+  "period": "1942–1945",
+  "pages": 650
+ },
+ {
   "n": 179,
   "era": 10,
   "type": "Nonfiction",
-  "title": "Neptune's Inferno: The U.S. Navy at Guadalcanal",
-  "author": "James D. Hornfischer",
-  "year": 2011,
-  "period": "1942–1943",
-  "pages": 550
+  "title": "The Abandonment of the Jews: America and the Holocaust, 1941–1945",
+  "author": "David S. Wyman",
+  "year": 1984,
+  "period": "1938–1945",
+  "pages": 450
  },
  {
   "n": 180,
@@ -1803,21 +1803,21 @@
   "n": 181,
   "era": 10,
   "type": "Biography",
-  "title": "George Marshall: Defender of the Republic",
-  "author": "David L. Roll",
-  "year": 2019,
-  "period": "1880–1959",
-  "pages": 550
+  "title": "American Prometheus: The Triumph and Tragedy of J. Robert Oppenheimer",
+  "author": "Kai Bird and Martin J. Sherwin",
+  "year": 2005,
+  "period": "1904–1967",
+  "pages": 750
  },
  {
   "n": 182,
   "era": 10,
   "type": "Biography",
-  "title": "Unbroken: A World War II Story of Survival, Resilience, and Redemption",
-  "author": "Laura Hillenbrand",
-  "year": 2010,
-  "period": "1917–1998",
-  "pages": 450
+  "title": "George Marshall: Defender of the Republic",
+  "author": "David L. Roll",
+  "year": 2019,
+  "period": "1880–1959",
+  "pages": 550
  },
  {
   "n": 183,
@@ -1853,26 +1853,6 @@
   "n": 186,
   "era": 11,
   "type": "Nonfiction",
-  "title": "The Color of Law: A Forgotten History of How Our Government Segregated America",
-  "author": "Richard Rothstein",
-  "year": 2017,
-  "period": "1930s–2010s",
-  "pages": 350
- },
- {
-  "n": 187,
-  "era": 11,
-  "type": "Nonfiction",
-  "title": "A Conspiracy So Immense: The World of Joe McCarthy",
-  "author": "David M. Oshinsky",
-  "year": 1983,
-  "period": "1950–1957",
-  "pages": 600
- },
- {
-  "n": 188,
-  "era": 11,
-  "type": "Nonfiction",
   "title": "Polio: An American Story",
   "author": "David M. Oshinsky",
   "year": 2005,
@@ -1880,17 +1860,7 @@
   "pages": 350
  },
  {
-  "n": 189,
-  "era": 11,
-  "type": "Nonfiction",
-  "title": "Ike's Bluff: President Eisenhower's Secret Battle to Save the World",
-  "author": "Evan Thomas",
-  "year": 2012,
-  "period": "1953–1961",
-  "pages": 450
- },
- {
-  "n": 190,
+  "n": 187,
   "era": 11,
   "type": "Biography",
   "title": "Jackie Robinson: A Biography",
@@ -1900,17 +1870,17 @@
   "pages": 500
  },
  {
-  "n": 191,
+  "n": 188,
   "era": 11,
   "type": "Nonfiction",
-  "title": "Eyes on the Prize: America's Civil Rights Years, 1954–1965",
-  "author": "Juan Williams",
-  "year": 1987,
-  "period": "1954–1965",
-  "pages": 350
+  "title": "Ike's Bluff: President Eisenhower's Secret Battle to Save the World",
+  "author": "Evan Thomas",
+  "year": 2012,
+  "period": "1953–1961",
+  "pages": 450
  },
  {
-  "n": 192,
+  "n": 189,
   "era": 11,
   "type": "Nonfiction",
   "title": "The Brothers: John Foster Dulles, Allen Dulles, and Their Secret World War",
@@ -1918,6 +1888,36 @@
   "year": 2013,
   "period": "1953–1961",
   "pages": 400
+ },
+ {
+  "n": 190,
+  "era": 11,
+  "type": "Nonfiction",
+  "title": "A Conspiracy So Immense: The World of Joe McCarthy",
+  "author": "David M. Oshinsky",
+  "year": 1983,
+  "period": "1950–1957",
+  "pages": 600
+ },
+ {
+  "n": 191,
+  "era": 11,
+  "type": "Nonfiction",
+  "title": "The Color of Law: A Forgotten History of How Our Government Segregated America",
+  "author": "Richard Rothstein",
+  "year": 2017,
+  "period": "1930s–2010s",
+  "pages": 350
+ },
+ {
+  "n": 192,
+  "era": 11,
+  "type": "Nonfiction",
+  "title": "Eyes on the Prize: America's Civil Rights Years, 1954–1965",
+  "author": "Juan Williams",
+  "year": 1987,
+  "period": "1954–1965",
+  "pages": 350
  },
  {
   "n": 193,
@@ -1963,16 +1963,6 @@
   "n": 197,
   "era": 11,
   "type": "Nonfiction",
-  "title": "One Minute to Midnight: Kennedy, Khrushchev, and Castro on the Brink of Nuclear War",
-  "author": "Michael Dobbs",
-  "year": 2008,
-  "period": "1962",
-  "pages": 450
- },
- {
-  "n": 198,
-  "era": 11,
-  "type": "Nonfiction",
   "title": "The Feminine Mystique",
   "author": "Betty Friedan",
   "year": 1963,
@@ -1980,7 +1970,27 @@
   "pages": 400
  },
  {
+  "n": 198,
+  "era": 11,
+  "type": "Nonfiction",
+  "title": "One Minute to Midnight: Kennedy, Khrushchev, and Castro on the Brink of Nuclear War",
+  "author": "Michael Dobbs",
+  "year": 2008,
+  "period": "1962",
+  "pages": 450
+ },
+ {
   "n": 199,
+  "era": 12,
+  "type": "Nonfiction",
+  "title": "Silent Spring",
+  "author": "Rachel Carson",
+  "year": 1962,
+  "period": "1962",
+  "pages": 368
+ },
+ {
+  "n": 200,
   "era": 12,
   "type": "Nonfiction",
   "title": "The Passage of Power: The Years of Lyndon Johnson, Vol. 4",
@@ -1990,7 +2000,7 @@
   "pages": 600
  },
  {
-  "n": 200,
+  "n": 201,
   "era": 12,
   "type": "Nonfiction",
   "title": "Freedom Summer",
@@ -1998,16 +2008,6 @@
   "year": 2010,
   "period": "1964",
   "pages": 350
- },
- {
-  "n": 201,
-  "era": 12,
-  "type": "Biography",
-  "title": "King: A Life",
-  "author": "Jonathan Eig",
-  "year": 2023,
-  "period": "1929–1968",
-  "pages": 600
  },
  {
   "n": 202,
@@ -2022,6 +2022,16 @@
  {
   "n": 203,
   "era": 12,
+  "type": "Biography",
+  "title": "King: A Life",
+  "author": "Jonathan Eig",
+  "year": 2023,
+  "period": "1929–1968",
+  "pages": 600
+ },
+ {
+  "n": 204,
+  "era": 12,
   "type": "Nonfiction",
   "title": "The Best and the Brightest",
   "author": "David Halberstam",
@@ -2030,67 +2040,17 @@
   "pages": 700
  },
  {
-  "n": 204,
-  "era": 12,
-  "type": "Nonfiction",
-  "title": "Dispatches",
-  "author": "Michael Herr",
-  "year": 1977,
-  "period": "1967–1969",
-  "pages": 250
- },
- {
   "n": 205,
   "era": 12,
   "type": "Nonfiction",
-  "title": "The Final Days",
-  "author": "Carl Bernstein and Bob Woodward",
-  "year": 1976,
-  "period": "1973–1974",
-  "pages": 500
+  "title": "A Rumor of War",
+  "author": "Philip Caputo",
+  "year": 1977,
+  "period": "1965–1966",
+  "pages": 350
  },
  {
   "n": 206,
-  "era": 12,
-  "type": "Nonfiction",
-  "title": "The Sixties: Years of Hope, Days of Rage",
-  "author": "Todd Gitlin",
-  "year": 1987,
-  "period": "1960s",
-  "pages": 550
- },
- {
-  "n": 207,
-  "era": 12,
-  "type": "Nonfiction",
-  "title": "1968: The Year That Rocked the World",
-  "author": "Mark Kurlansky",
-  "year": 2004,
-  "period": "1968",
-  "pages": 450
- },
- {
-  "n": 208,
-  "era": 12,
-  "type": "Nonfiction",
-  "title": "A Man on the Moon: The Voyages of the Apollo Astronauts",
-  "author": "Andrew Chaikin",
-  "year": 1994,
-  "period": "1960s–1972",
-  "pages": 600
- },
- {
-  "n": 209,
-  "era": 12,
-  "type": "Nonfiction",
-  "title": "Hue 1968: A Turning Point of the American War in Vietnam",
-  "author": "Mark Bowden",
-  "year": 2017,
-  "period": "1968",
-  "pages": 600
- },
- {
-  "n": 210,
   "era": 12,
   "type": "Nonfiction",
   "title": "The Vietnam War: An Intimate History",
@@ -2100,24 +2060,64 @@
   "pages": 600
  },
  {
+  "n": 207,
+  "era": 12,
+  "type": "Nonfiction",
+  "title": "Dispatches",
+  "author": "Michael Herr",
+  "year": 1977,
+  "period": "1967–1969",
+  "pages": 250
+ },
+ {
+  "n": 208,
+  "era": 12,
+  "type": "Nonfiction",
+  "title": "Hue 1968: A Turning Point of the American War in Vietnam",
+  "author": "Mark Bowden",
+  "year": 2017,
+  "period": "1968",
+  "pages": 600
+ },
+ {
+  "n": 209,
+  "era": 12,
+  "type": "Nonfiction",
+  "title": "1968: The Year That Rocked the World",
+  "author": "Mark Kurlansky",
+  "year": 2004,
+  "period": "1968",
+  "pages": 450
+ },
+ {
+  "n": 210,
+  "era": 12,
+  "type": "Nonfiction",
+  "title": "Helter Skelter: The True Story of the Manson Murders",
+  "author": "Vincent Bugliosi and Curt Gentry",
+  "year": 1974,
+  "period": "1969–1971",
+  "pages": 687
+ },
+ {
   "n": 211,
   "era": 12,
-  "type": "Biography",
-  "title": "Being Nixon: A Man Divided",
-  "author": "Evan Thomas",
-  "year": 2015,
-  "period": "1913–1994",
+  "type": "Nonfiction",
+  "title": "A Man on the Moon: The Voyages of the Apollo Astronauts",
+  "author": "Andrew Chaikin",
+  "year": 1994,
+  "period": "1960s–1972",
   "pages": 600
  },
  {
   "n": 212,
   "era": 12,
   "type": "Nonfiction",
-  "title": "All the President's Men",
-  "author": "Carl Bernstein and Bob Woodward",
-  "year": 1974,
-  "period": "1972–1974",
-  "pages": 350
+  "title": "Stonewall",
+  "author": "Martin Duberman",
+  "year": 1993,
+  "period": "1969",
+  "pages": 300
  },
  {
   "n": 213,
@@ -2132,26 +2132,6 @@
  {
   "n": 214,
   "era": 12,
-  "type": "Nonfiction",
-  "title": "Stonewall",
-  "author": "Martin Duberman",
-  "year": 1993,
-  "period": "1969",
-  "pages": 300
- },
- {
-  "n": 215,
-  "era": 12,
-  "type": "Nonfiction",
-  "title": "A Rumor of War",
-  "author": "Philip Caputo",
-  "year": 1977,
-  "period": "1965–1966",
-  "pages": 350
- },
- {
-  "n": 216,
-  "era": 12,
   "type": "Biography",
   "title": "The Crusades of Cesar Chavez",
   "author": "Miriam Pawel",
@@ -2160,14 +2140,34 @@
   "pages": 550
  },
  {
+  "n": 215,
+  "era": 12,
+  "type": "Biography",
+  "title": "Being Nixon: A Man Divided",
+  "author": "Evan Thomas",
+  "year": 2015,
+  "period": "1913–1994",
+  "pages": 600
+ },
+ {
+  "n": 216,
+  "era": 12,
+  "type": "Nonfiction",
+  "title": "All the President's Men",
+  "author": "Carl Bernstein and Bob Woodward",
+  "year": 1974,
+  "period": "1972–1974",
+  "pages": 350
+ },
+ {
   "n": 217,
   "era": 12,
   "type": "Nonfiction",
-  "title": "A Fierce Green Fire: The American Environmental Movement",
-  "author": "Philip Shabecoff",
-  "year": 1993,
-  "period": "1960s–1990",
-  "pages": 350
+  "title": "The Final Days",
+  "author": "Carl Bernstein and Bob Woodward",
+  "year": 1976,
+  "period": "1973–1974",
+  "pages": 500
  },
  {
   "n": 218,
@@ -2193,21 +2193,21 @@
   "n": 220,
   "era": 13,
   "type": "Nonfiction",
-  "title": "And the Band Played On: Politics, People, and the AIDS Epidemic",
-  "author": "Randy Shilts",
-  "year": 1987,
-  "period": "1980–1985",
-  "pages": 650
- },
- {
-  "n": 221,
-  "era": 13,
-  "type": "Nonfiction",
   "title": "Sleepwalking Through History: America in the Reagan Years",
   "author": "Haynes Johnson",
   "year": 1991,
   "period": "1981–1989",
   "pages": 500
+ },
+ {
+  "n": 221,
+  "era": 13,
+  "type": "Nonfiction",
+  "title": "And the Band Played On: Politics, People, and the AIDS Epidemic",
+  "author": "Randy Shilts",
+  "year": 1987,
+  "period": "1980–1985",
+  "pages": 650
  },
  {
   "n": 222,
@@ -2313,6 +2313,16 @@
   "n": 232,
   "era": 14,
   "type": "Nonfiction",
+  "title": "Too Close to Call: The Thirty-Six-Day Battle to Decide the 2000 Election",
+  "author": "Jeffrey Toobin",
+  "year": 2001,
+  "period": "2000",
+  "pages": 350
+ },
+ {
+  "n": 233,
+  "era": 14,
+  "type": "Nonfiction",
   "title": "The Looming Tower: Al-Qaeda and the Road to 9/11",
   "author": "Lawrence Wright",
   "year": 2006,
@@ -2320,7 +2330,7 @@
   "pages": 450
  },
  {
-  "n": 233,
+  "n": 234,
   "era": 14,
   "type": "Nonfiction",
   "title": "102 Minutes: The Untold Story of the Fight to Survive Inside the Twin Towers",
@@ -2328,16 +2338,6 @@
   "year": 2005,
   "period": "2001",
   "pages": 300
- },
- {
-  "n": 234,
-  "era": 14,
-  "type": "Nonfiction",
-  "title": "Too Close to Call: The Thirty-Six-Day Battle to Decide the 2000 Election",
-  "author": "Jeffrey Toobin",
-  "year": 2001,
-  "period": "2000",
-  "pages": 350
  },
  {
   "n": 235,
@@ -2352,12 +2352,12 @@
  {
   "n": 236,
   "era": 14,
-  "type": "Nonfiction",
-  "title": "Enrique's Journey",
-  "author": "Sonia Nazario",
-  "year": 2006,
-  "period": "2000s",
-  "pages": 300
+  "type": "Biography",
+  "title": "Angler: The Cheney Vice Presidency",
+  "author": "Barton Gellman",
+  "year": 2008,
+  "period": "1941–2008",
+  "pages": 450
  },
  {
   "n": 237,
@@ -2372,6 +2372,16 @@
  {
   "n": 238,
   "era": 14,
+  "type": "Nonfiction",
+  "title": "Enrique's Journey",
+  "author": "Sonia Nazario",
+  "year": 2006,
+  "period": "2000s",
+  "pages": 300
+ },
+ {
+  "n": 239,
+  "era": 14,
   "type": "Biography",
   "title": "The Bridge: The Life and Rise of Barack Obama",
   "author": "David Remnick",
@@ -2380,7 +2390,7 @@
   "pages": 650
  },
  {
-  "n": 239,
+  "n": 240,
   "era": 14,
   "type": "Nonfiction",
   "title": "Too Big to Fail",
@@ -2390,7 +2400,7 @@
   "pages": 600
  },
  {
-  "n": 240,
+  "n": 241,
   "era": 14,
   "type": "Nonfiction",
   "title": "The Big Short",
@@ -2400,7 +2410,7 @@
   "pages": 300
  },
  {
-  "n": 241,
+  "n": 242,
   "era": 14,
   "type": "Biography",
   "title": "Steve Jobs",
@@ -2410,27 +2420,7 @@
   "pages": 600
  },
  {
-  "n": 242,
-  "era": 14,
-  "type": "Nonfiction",
-  "title": "Dreamland: The True Tale of America's Opiate Epidemic",
-  "author": "Sam Quinones",
-  "year": 2015,
-  "period": "1990s–2015",
-  "pages": 400
- },
- {
   "n": 243,
-  "era": 14,
-  "type": "Biography",
-  "title": "Angler: The Cheney Vice Presidency",
-  "author": "Barton Gellman",
-  "year": 2008,
-  "period": "1941–2008",
-  "pages": 450
- },
- {
-  "n": 244,
   "era": 14,
   "type": "Nonfiction",
   "title": "The Innovators: How a Group of Hackers, Geniuses, and Geeks Created the Digital Revolution",
@@ -2440,7 +2430,7 @@
   "pages": 500
  },
  {
-  "n": 245,
+  "n": 244,
   "era": 14,
   "type": "Nonfiction",
   "title": "Evicted: Poverty and Profit in the American City",
@@ -2450,14 +2440,24 @@
   "pages": 450
  },
  {
+  "n": 245,
+  "era": 14,
+  "type": "Nonfiction",
+  "title": "Dreamland: The True Tale of America's Opiate Epidemic",
+  "author": "Sam Quinones",
+  "year": 2015,
+  "period": "1990s–2015",
+  "pages": 400
+ },
+ {
   "n": 246,
   "era": 14,
-  "type": "Biography",
-  "title": "Supreme Discomfort: The Divided Soul of Clarence Thomas",
-  "author": "Kevin Merida and Michael A. Fletcher",
-  "year": 2007,
-  "period": "1948–2007",
-  "pages": 450
+  "type": "Nonfiction",
+  "title": "Bad Blood: Secrets and Lies in a Silicon Valley Startup",
+  "author": "John Carreyrou",
+  "year": 2018,
+  "period": "2003–2018",
+  "pages": 350
  },
  {
   "n": 247,
@@ -2472,25 +2472,15 @@
  {
   "n": 248,
   "era": 14,
-  "type": "Nonfiction",
-  "title": "Bad Blood: Secrets and Lies in a Silicon Valley Startup",
-  "author": "John Carreyrou",
-  "year": 2018,
-  "period": "2003–2018",
-  "pages": 350
+  "type": "Biography",
+  "title": "Elon Musk",
+  "author": "Walter Isaacson",
+  "year": 2023,
+  "period": "1971–2023",
+  "pages": 688
  },
  {
   "n": 249,
-  "era": 14,
-  "type": "Nonfiction",
-  "title": "Empire of AI: Dreams and Nightmares in Sam Altman's OpenAI",
-  "author": "Karen Hao",
-  "year": 2025,
-  "period": "2015–2025",
-  "pages": 480
- },
- {
-  "n": 250,
   "era": 14,
   "type": "Nonfiction",
   "title": "The Premonition: A Pandemic Story",
@@ -2498,5 +2488,15 @@
   "year": 2021,
   "period": "2019–2021",
   "pages": 350
+ },
+ {
+  "n": 250,
+  "era": 14,
+  "type": "Nonfiction",
+  "title": "Empire of AI: Dreams and Nightmares in Sam Altman's OpenAI",
+  "author": "Karen Hao",
+  "year": 2025,
+  "period": "2015–2025",
+  "pages": 480
  }
 ]
