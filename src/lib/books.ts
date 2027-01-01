@@ -18,7 +18,7 @@ export const SERIES = {
   name: 'America 250',
   total: 250,
   // Change this to the number of the book you are reading now.
-  currentlyReading: 1,
+  currentlyReading: 2,
 } as const;
 
 export interface Book {
