@@ -6,7 +6,7 @@ const { frontmatter } = Astro.props;
 ---
 
 <BaseLayout title={frontmatter.title} description={frontmatter.description} active={frontmatter.active ?? ''}>
-  <div class="article-head" style="padding: 32px 0 20px">
+  <div style="padding: 32px 0 20px">
     <h1 class="eyebrow" style="margin: 0">{frontmatter.eyebrow ?? 'JaxTrails'}</h1>
   </div>
   <div class="prose"><slot /></div>
