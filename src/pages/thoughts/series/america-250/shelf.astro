@@ -5,14 +5,13 @@ import { BOOKS, ERAS, SERIES, STATUS_LABEL, getSeriesState, seriesUrl } from '..
 const st = await getSeriesState();
 const rows = BOOKS.map((b) => ({ ...b, status: st.status(b.n), url: st.reviewByBook.get(b.n)?.id }));
 ---
-<BaseLayout title="The shelf · America 250" description="All 250 books in the America 250 series." active="thoughts">
+<BaseLayout title="All 250 books · America 250" description="All 250 books in the America 250 series." active="thoughts">
   <nav class="crumbs" aria-label="Breadcrumb">
     <a href="/">Trail Thoughts</a><span aria-hidden="true">&rsaquo;</span>
     <a href="/thoughts/category/reading/">Reading</a><span aria-hidden="true">&rsaquo;</span>
     <a href={seriesUrl()}>America 250</a>
   </nav>
-  <section class="page-head" style="padding-top:24px"><h1 class="sign sign--right sign--page usa-sign">The Shelf</h1></section>
-  <form class="shelf-search" role="search" onsubmit="return false">
+  <form class="shelf-search" role="search" style="margin-top: 24px" onsubmit="return false">
     <input id="q" type="search" placeholder="Search title, author or era" aria-label="Search the shelf" />
     <button type="button" id="go" aria-label="Search">
       <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="8" cy="8" r="6"/><path d="M13 13l5 5"/></svg>
