@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import PageHead from '../../../../components/PageHead.astro';
 import SectionHead from '../../../../components/SectionHead.astro';
 import PostItem from '../../../../components/PostItem.astro';
 import EraBar from '../../../../components/EraBar.astro';
@@ -11,10 +12,7 @@ const cur = bookByNumber(SERIES.currentlyReading)!;
 const curEra = eraOf(cur);
 ---
 <BaseLayout title="America 250" description="250 books on American history, read in chronological order." active="thoughts" minimalFooter>
-  <section class="top">
-    <a class="back" href="/thoughts/category/reading/">&larr; Reading</a>
-    <h1 class="sign sign--right sign--page usa-sign">America 250</h1>
-  </section>
+  <PageHead title="America 250" backHref="/thoughts/category/reading/" backLabel="Reading" />
 
   <SectionHead title="Introduction" />
   <p class="intro">250 books on American history, read in the order of the period each one covers, from first contact to today. Each book gets a review when I finish it.</p>
@@ -38,9 +36,9 @@ const curEra = eraOf(cur);
 
   <a class="shelf-box" href={shelfUrl()}>
     <span class="usa-stars">&#9733; &#9733; &#9733;</span>
-    <span class="shelf-title">See the shelf: all {SERIES.total} books</span>
+    <span class="shelf-title">All {SERIES.total} books</span>
     <span class="series-count">{st.readCount} read &middot; 1 reading &middot; {SERIES.total - st.readCount - 1} up next</span>
-    <span class="series-open">Open the shelf &rarr;</span>
+    <span class="series-open">View the full list &rarr;</span>
   </a>
 
   <div class="gap"><SectionHead title="Reviews" /></div>
@@ -71,15 +69,6 @@ const curEra = eraOf(cur);
 </BaseLayout>
 
 <style>
-  .top { padding: 64px 0 40px; }
-  .back {
-    display: inline-flex; align-items: center; min-height: 44px;
-    font-family: var(--label); font-size: 14px; font-weight: 500;
-    letter-spacing: 0.18em; text-transform: uppercase;
-    color: var(--ember); text-decoration: none;
-  }
-  .back:hover { text-decoration: underline; }
-  .top .sign { margin-top: 8px; }
   .gap { margin-top: 64px; }
   .intro { margin: 24px 0 0; font-size: 22px; line-height: 1.5; color: var(--body); }
   .gap + :global(.erabar) { margin-top: 24px; }
