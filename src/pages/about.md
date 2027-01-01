@@ -6,14 +6,12 @@ eyebrow: About this place
 active: about
 ---
 
-Okay, testing this out - something that seemingly would have been impossible 2-3 years ago for me is now available after 2 nights messing around on my computer - crazy!
+I started this personal writing space as a challenge stemming from a 2025 year end goal setting session, where I vaguely vowed to "get a new hobby", which was doomed to fail given the lack of specificity and the motivating driver being "New Year, New Me".
 
-## What you'll find here
+After waffling around a few other ventures, the idea of practicing, failing, iterating, and ultimately becoming a better writer continued to nag at me through the balance of 2026, and now here I stand.
 
-**Trail Reviews** are honest write-ups of parks and the trails inside them. Parks get a review. Trails get a review and a rating of one to five blazes.
+As with many ventures, I expect the purpose to shift over time, and I'm trying a few things out to get my feet wet.
 
-**Trail Thoughts** is personal writing: Reflections, Reading, and Everything Else.
+For anyone reading, I hope to 1% inspire you to start or continue something new, unique, analog, and difficult. Your brain will thank you!
 
-## Why blazes
-
-A blaze is the painted mark that tells you you're still on the trail. Here, it's also the rating.
+\- Jack "Jax"
